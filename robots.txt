@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://temirlanmakhutov-ux.github.io/nice-try/sitemap.xml
