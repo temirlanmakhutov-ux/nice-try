@@ -11,7 +11,7 @@ const EPOCH = Date.UTC(2026, 11, 25);
  * Add new scenes to the END of the list and a new line here: past and running days
  * then stay the same for everyone, whatever version of the site they have open.
  */
-export const RELEASES: readonly { from: number; count: number }[] = [{ from: 1, count: 60 }];
+export const RELEASES: readonly { from: number; count: number }[] = [{ from: 1, count: 100 }];
 
 export function dayNumber(now: Date): number {
   const local = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());

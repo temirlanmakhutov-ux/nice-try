@@ -595,3 +595,382 @@ a In your contacts
 > Hi! The water will be off tomorrow from 10 to 12, {1:the notice is by the lift}
 1 You can go and see the notice yourself.
 w Anything you can check with your own eyes is easy to trust.
+
+@video-boss
+c A video call. You can see your director and two colleagues.
+f Laura Stein, Director
+a Incoming video call
+> Hi, thanks for joining. {1:This stays between us for now.}
+> We're buying a company, and {2:the first payment has to leave today}. I'll send you the account.
+> I know it's unusual, but I'm counting on you.
+1 A secret payment is a payment nobody can stop.
+2 Big deals don't hang on one person and one afternoon.
+w Faces can be faked live. End the call and ring your director on the usual number.
+
+@cruise-job
+c You sent your CV to several job sites.
+f Blue Fjord Cruises, HR
+a jobs@{1:bluefjord-career.example}
+s You're hired!
+> {2:We liked your CV, so no interview is needed.} You'll earn $4,800 a month, food and cabin included.
+> {3:Please pay $240 for your visa and uniform} within two days. You'll get it back with your first salary.
+1 Look the company up. Its real site has a different address.
+2 Nobody hires a stranger without talking to them.
+3 An employer pays you, not the other way round.
+w If a job costs money before it starts, there is no job.
+
+@sold-out
+c Tickets for the concert are sold out.
+f Tickets Last Minute
+a Page with 12 followers
+> Two tickets, front row, my friend is ill. {1:Same price as the box office}
+> {2:Bank transfer only, no time to meet.} Three people are already writing to me
+1 A front row seat at the normal price is there to switch off your doubts.
+2 Money you transfer to a stranger doesn't come back.
+w Buy from the official resale. One picture of a ticket can be sold a hundred times.
+
+@page-strike
+f {1:Pixi Support Team}
+a Message request
+> Your page has broken our copyright rules and {2:will be deleted in 24 hours}
+> If you think this is a mistake, appeal here: {3:pixi-appeal.example}
+1 The network itself doesn't write to you from an ordinary account.
+2 Losing years of photos is frightening. That's the plan.
+3 The page will ask for your password, and then the account is theirs.
+w Check warnings only inside the app's own settings.
+
+@loan-approved
+f QuickCredit
+> Your loan of $5,000 at 0% has been approved! {1:Pay $35 for insurance} {2:today} and get the money in 10 minutes
+1 A real lender takes its costs out of the loan.
+2 They hurry you, because tomorrow you'd ask somebody.
+w You didn't ask for a loan? Then nobody approved one.
+
+@overpaid
+c You sold a table online for $120.
+f Buyer
+a New account
+> Hello! I've sent the money, but {1:by mistake I transferred $720 instead of $120}
+> {2:Could you please send me back the $600? It's for my mother's medicine}
+> Here is the receipt, look
+1 A picture of a receipt isn't money. Look at your account.
+2 A sad reason, so that you act before you check.
+w Send nothing back yourself. Ask your bank: a real mistake is reversed by the bank.
+
+@free-puppy
+f Puppies looking for a home
+a Page created last week
+> Bella is 8 weeks old, and she's free! We only want a good family for her
+> {1:She's in another city, so you just pay $90 for the transport}
+> {2:A family with children is asking too, please decide today}
+1 The puppy in the photo doesn't exist. The transport is the whole business.
+2 The other family is there to hurry you.
+w See the animal before you pay anything. No visit, no payment.
+
+@camera-threat
+f Unknown sender
+a {1:a77193@mailbox-free.example}
+s I have recorded you
+> I got into your device and {2:recorded you through your camera}.
+> {3:Send $900 to my crypto wallet within 48 hours}, or all your contacts will see it. Don't go to the police.
+1 The same letter went to millions of addresses.
+2 They have no recording. If they had, they'd show you.
+3 Those who pay once are asked again.
+w Don't pay and don't answer. Delete it, and tell somebody. You're not alone with this.
+
+@free-wifi
+c You're at the airport, looking for free Wi-Fi.
+f {1:airport-free-wifi.example}
+s Free Wi-Fi for passengers
+> To connect, {2:sign in with your e-mail address and your e-mail password}.
+b Connect
+1 Anyone can open a network and give it the airport's name.
+2 Wi-Fi never needs the password to your mail.
+w Ask the staff what their network is called, or use your mobile data.
+
+@family-subsidy
+f Family Support 2027
+a {1:Page created 5 days ago}
+s Every family gets $500 from the state
+> Only until Friday! {2:Enter your card number and the code from the text message}, and the money arrives within an hour.
+b Get the payment
+1 A state office doesn't open five days ago.
+2 To send you money, nobody needs a code from your phone.
+w Look for payments on the state's own site. If it isn't there, it doesn't exist.
+
+@miracle-cure
+f Healthy Joints Today
+a Sponsored post
+s Doctors are silent about this
+> {1:One jar, and the pain is gone in seven days.} Even a famous professor recommends it!
+> {2:80% off, only 14 jars left}
+b Order now
+1 If it healed everybody in a week, your doctor would tell you.
+2 The jars never run out. The counter starts again for the next visitor.
+w Before you buy a cure, ask a doctor or a pharmacist. It's free.
+
+@better-rate
+f Exchange, good rate
+a Not in your contacts
+> Buying or selling dollars? {1:My rate is better than any bank's}
+> {2:You transfer first, I send mine a minute later.} I've been doing this for five years, everybody is happy
+1 Nobody gives money away. The better rate is the bait.
+2 Whoever sends first loses.
+w Change money where there's a sign, a receipt and an address.
+
+@courier-code
+f Heron Post, courier
+a Incoming call
+> Hello, this is your courier. I have a parcel for you.
+> To hand it over, I have to confirm your order.
+> {1:You'll get a text now, tell me the four digits}.
+> {2:I'm already at your building, please hurry.}
+1 The code isn't for a parcel. It opens your account.
+2 They say they're close so that you don't think.
+w A courier needs your door, not your code. Look in the delivery app.
+
+@clinic-code
+f City Clinic
+a Incoming call
+> Good afternoon, this is the clinic. Your electronic health card ends this week.
+> We're renewing them by phone, so that you don't have to queue.
+> {1:Read me the code from the message}, and your new card is ready.
+> {2:If not, you'll be removed from your doctor's list.}
+1 No clinic needs a code from your phone.
+2 First they're kind, then they frighten you.
+w Hang up and call the clinic on the number you know.
+
+@app-update
+f Otter Bank
+> From tomorrow the old app will stop working. {1:Install the new version here:} {2:otterbank-app.example}
+1 Apps are updated in the app store, never through a link in a message.
+2 This isn't the bank's address. The real one is otterbank.example.
+w A program from a link can read your messages. Update only in the app store.
+
+@inspector-call
+c The photo and the name are your director's.
+f Laura Stein
+a {1:New account, not her usual number}
+> Good morning. We have a check from the ministry, it's confidential
+> {2:Inspector Moran will call you today. Do everything he says, and don't tell your colleagues}
+1 Anyone can put a name and a photo on a new account.
+2 The first person makes you trust the second one. Both are the same gang.
+w Call your director, or walk to the office. Then nobody will call you any more.
+
+@car-abroad
+c You're looking for a used car.
+f Mark, seller
+a Account without reviews
+> The car is like new. {1:I've moved abroad, that's why it's so cheap}
+> {2:Pay the shipping, $700, and it will be at your door in a week.} If you don't like it, send it back
+1 A good reason for a price that's too good.
+2 You'd be paying for a car you've only seen in pictures.
+w Look, drive, check the papers, and only then pay.
+
+@renewal-call
+f Lynx Antivirus
+a billing@{1:lynx-invoice.example}
+s Payment received: $399.99
+> Thank you! Your subscription has been renewed for three years.
+> {2:If you didn't order this, call us within 24 hours to get your money back: 1-800-…}
+1 Nobody took any money. Look at your account.
+2 The number is the trap. "To return the money" they'll ask to see your screen.
+w Don't call the number in the letter. Look at your bank account first.
+
+@voice-message
+f Unknown number
+> You have 1 new voice message (0:42). Listen: {1:voice-msg-77.example}
+1 Voice messages live in your phone or your messenger, not on a strange site.
+w Curiosity is a string too. Whoever really needs you will call again.
+
+@game-coins
+c Your child shows you this message.
+f Coins4Free
+a Not in your contacts
+> You've won 10,000 coins for your game!
+> {1:Type in a parent's card number to prove you're a real person.} {2:Don't tell them, it's a surprise}
+1 Nobody proves they're real with a card number.
+2 Whoever teaches a child to keep secrets from parents is up to no good.
+w Thank your child for showing you. That's exactly the right reflex.
+
+@viewing-fee
+c You found a nice flat in an advert.
+f Agent Paul
+a Account from this month
+> Yes, it's free, you can see it today at 18:00
+> {1:Many people don't show up, so there's a $30 fee for the visit. You'll get it back}
+> {2:Send it in the next 15 minutes, or I'll give your time to somebody else}
+1 A real agent earns money when you move in, not when you look.
+2 Fifteen minutes, so that you don't look up the agency.
+w Pay nothing before you've seen the flat and the contract.
+
+@doctor-call
+f City Hospital
+a Incoming call
+> Is this Alex? I'm the doctor on duty. Your mother has just been brought to us.
+> Her condition is serious. {1:She needs a medicine that we don't have in the hospital.}
+> {2:My courier will buy it at once if you transfer $850 now.}
+> {3:She can't come to the phone.}
+1 A hospital treats first. It doesn't collect money by phone.
+2 A private card and a hurry. Hospitals don't work like that.
+3 That's the one thing you should check.
+w Call your mother. If she doesn't answer, look up the hospital's number and ask for her.
+
+@photos-deleted
+f Cloud Storage
+a {1:alert@cloud-storage-renew.example}
+s Your 4,218 photos will be deleted tonight
+> Your payment didn't go through. {2:Update your card within 6 hours}, or all your photos will be gone for ever.
+b Save my photos
+1 Not the address of the service you use.
+2 Real services wait for weeks and write several times.
+w Open the storage app yourself. If there's a problem, you'll see it there.
+
+@closed-presale
+c A person you met in an online group last month.
+f Kevin
+a In your contacts
+> I'm not supposed to tell anyone, but {1:tomorrow a new coin comes out, and it will go up tenfold}
+> I've kept a place for you, minimum $500. {2:It closes tonight}
+1 Nobody knows tomorrow's price. Those who do don't share it.
+2 A door that's closing makes people run.
+w A secret tip from a new friend is an old trick. Let it go up without you.
+
+@parcel-late
+c You ordered shoes on Monday.
+f Heron Post
+a info@{1:heronpost.example}
+s Your parcel will be late
+> We're sorry: your parcel will arrive on Friday, not on Wednesday. {2:You don't need to do anything.}
+1 Exactly the company's address.
+2 No payment, no link, only an apology.
+w Bad news without a request is usually true.
+
+@bank-sunday
+f Otter Bank
+> On Sunday from 02:00 to 05:00 our app won't be available because of maintenance. {1:Cards will work as usual.}
+1 They tell you something and want nothing.
+w An announcement isn't an attack. Sleep well on Sunday.
+
+@dentist
+c You have an appointment tomorrow.
+f Dr. Weber's practice
+> We look forward to seeing you tomorrow at 11:15. {1:If you can't come, please call the practice.}
+1 The right day, no link, and you know the number.
+w It knows what only your dentist knows, and asks for nothing.
+
+@birthday
+f Marta
+a In your contacts, her usual number
+> Saturday at seven, at my place! {1:Don't bring anything, just come hungry}
+1 No money, no link, only cake.
+w Some messages are simply nice. Go.
+
+@dad-shop
+f Dad
+a In your contacts, his usual number
+> Hi, it's me. I'm in the shop, they don't have the milk you like.
+> Shall I take the other one, or go to the shop on the corner?
+> {1:Call me back if we get cut off.}
+1 His number, his voice, a question about milk, and you may call back.
+w You can always ring back on the number you know. Dad will be glad.
+
+@interview
+c Last week you applied for a job at Birch & Co.
+f Nina Hall, Birch & Co
+a nina.hall@{1:birch-co.example}
+s Interview on Thursday
+> Thank you for your application. We'd like to meet you {2:in our office on Thursday at 14:00}.
+> {3:Please bring your passport to the reception.} If the time doesn't suit you, just reply.
+1 The company's own address.
+2 They want to see you, in a real place.
+3 You show your papers there. Nobody asks you to send them.
+w A real employer wants your time, not your money.
+
+@shared-folder
+f Sam from sales
+a In your contacts, colleague
+> The photos from Friday are in our team folder, {1:the one we always use}
+> Look at number 12, it's brilliant
+1 No link. You know the folder and open it yourself.
+w If a colleague did send a link, one short question would be enough.
+
+@tax-deadline
+c The tax office's real address is tax.gov.example.
+f Tax Office
+> Reminder: the last day for your tax return is 31 March. {1:Sign in to your account at tax.gov.example.}
+1 The real address, written out so that you can type it in yourself.
+w Weeks of time and no threats. That's how an office sounds.
+
+@planned-outage
+f City Power
+> Planned work: no electricity in Oak Street on Tuesday from 10:00 to 14:00. {1:We're sorry for the trouble.}
+1 No bill and no payment. Just a date.
+w Charge your phone on Monday evening.
+
+@hotel-welcome
+c You booked this hotel for next week. The message is in the booking chat.
+f Hotel Linden
+a Stork Travel chat
+> We look forward to seeing you! You can check in from 14:00
+> {1:You pay at the hotel, as you chose when booking.} Do you need a parking space?
+1 Nothing to pay now, and it matches your booking.
+w A real hotel asks when you'll arrive, not for your card.
+
+@jacket-refund
+c Last week you sent a jacket back to the shop.
+f Magpie Market
+a returns@{1:magpie.example}
+s Your refund is on its way
+> We've received your jacket. {2:$45.00 will go back to the card you paid with} in 3 to 5 days.
+> You don't need to do anything.
+1 Exactly the shop's address.
+2 To the same card. That's why they don't ask you for its number.
+w A real refund finds its own way back.
+
+@operator-offer
+f Badger Mobile
+a Incoming call
+> Hello, Badger Mobile. We have a cheaper plan that might suit you.
+> I'm only telling you about it. {1:I can't change anything on the phone, and I don't need any codes.}
+> {2:If you like it, choose it in the app or come to one of our shops.}
+1 A scammer needs your code. This caller refuses it.
+2 You decide later, by yourself.
+w Annoying, but honest. You can hang up on these as well.
+
+@new-card
+f Otter Bank
+a service@{1:otterbank.example}
+s Your new card is ready
+> Your card runs out in April. The new one is waiting for you at our branch in Mill Street.
+> {2:Please bring your passport. We won't ask you for your PIN.}
+1 The bank's exact address.
+2 You go there yourself, and they say what they'll never ask.
+w You don't have to believe the letter. Ask at the branch.
+
+@charity-report
+c You give $5 a month to this animal shelter.
+f Four Paws Shelter
+a news@{1:fourpaws-shelter.example}
+s What we did in February
+> Thanks to you, 23 dogs have found a home. {2:The full report is on our site.}
+> Thank you for being with us!
+1 The address you know from your donations.
+2 They show what they did with the money, and don't ask for more.
+w An honest charity is happy to be checked.
+
+@paper-form
+c This is the parents' chat of your child's class.
+f Ms. Reed, class teacher
+a Her usual number
+> Dear parents, today I put a form for the trip in your children's bags
+> {1:Please sign it on paper and give it back by Thursday}
+1 A piece of paper in a bag. Nothing to press.
+w If you're unsure, look in the bag.
+
+@platform-four
+c You're waiting at the station for your train.
+f City Railways
+> Your train at 15:20 leaves from platform 4, not from platform 2. {1:Please also look at the board.}
+1 It sends you to the board, where you can check it yourself.
+w Useful, and easy to check. Hurry, this time for a good reason.

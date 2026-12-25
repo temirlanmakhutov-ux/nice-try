@@ -595,3 +595,382 @@ a Rehberinde kayıtlı
 > Merhaba! Yarın 10 ile 12 arası su yok, {1:duyuru asansörün yanında asılı}
 1 Gidip duyuruyu kendin görebilirsin.
 w Kendi gözünle kontrol edebildiğin şeye güvenmek kolaydır.
+
+@video-boss
+c Görüntülü arama. Müdürünü ve iki iş arkadaşını görüyorsun.
+f Lale Şahin, Müdür
+a Gelen görüntülü arama
+> Merhaba, katıldığın için teşekkürler. {1:Bu şimdilik aramızda kalsın.}
+> Bir şirket satın alıyoruz ve {2:ilk ödeme bugün çıkmak zorunda}. Hesap bilgilerini göndereceğim.
+> Alışılmadık olduğunu biliyorum ama sana güveniyorum.
+1 Gizli ödeme, kimsenin durduramayacağı ödemedir.
+2 Büyük işler tek bir kişiye ve tek bir öğleden sonraya bağlı değildir.
+w Yüzler artık canlı görüşmede bile taklit ediliyor. Kapat ve müdürünü her zamanki numarasından ara.
+
+@cruise-job
+c Özgeçmişini birkaç iş sitesine gönderdin.
+f Blue Fjord Cruises, İK
+a jobs@{1:bluefjord-career.example}
+s İşe alındınız!
+> {2:Özgeçmişinizi beğendik, görüşmeye gerek yok.} Aylık 160.000 TL, yemek ve kamara dahil.
+> İki gün içinde {3:vize ve üniforma için 8.000 TL ödeyin}. İlk maaşla geri alacaksınız.
+1 Şirketi kendin ara. Gerçek sitesinin adresi başka.
+2 Kimse konuşmadan bir yabancıyı işe almaz.
+3 İşveren sana öder, sen ona değil.
+w Bir iş başlamadan para istiyorsa ortada iş yoktur.
+
+@sold-out
+c Konserin biletleri tükendi.
+f Son Dakika Bilet
+a 12 takipçili sayfa
+> İki bilet, en ön sıra, arkadaşım hastalandı. {1:Gişe fiyatına}
+> {2:Sadece havale, buluşacak vaktim yok.} Şimdiden üç kişi yazıyor
+1 Normal fiyata en ön sıra, şüphen sussun diye var.
+2 Yabancıya havale ettiğin para geri gelmez.
+w Resmi devir sitesinden al. Bir biletin fotoğrafı yüz kere satılabilir.
+
+@page-strike
+f {1:Pixi Destek}
+a Mesaj isteği
+> Sayfanız telif haklarını ihlal etti ve {2:24 saat içinde silinecek}
+> Bunun bir hata olduğunu düşünüyorsanız buradan itiraz edin: {3:pixi-appeal.example}
+1 Ağın kendisi sana sıradan bir hesaptan yazmaz.
+2 Yılların fotoğraflarını kaybetmek korkutur. Plan da bu.
+3 O sayfa şifreni soracak ve hesap onların olacak.
+w Uyarılara yalnızca uygulamanın kendi ayarlarından bak.
+
+@loan-approved
+f QuickCredit
+> %0 faizle 150.000 TL krediniz onaylandı! {1:1.200 TL sigortayı} {2:bugün} ödeyin, para 10 dakikada hesabınızda
+1 Gerçek kredi veren masrafını kredinin içinden keser.
+2 Acele ettiriyorlar, çünkü yarın birine sorardın.
+w Kredi istemedin mi? O zaman onaylayan da yok.
+
+@overpaid
+c İnternetten 4.000 TL'ye bir masa sattın.
+f Alıcı
+a Yeni hesap
+> Merhaba! Parayı gönderdim ama {1:yanlışlıkla 4.000 yerine 24.000 TL havale etmişim}
+> {2:Lütfen bana 20.000 TL'yi geri gönderir misiniz? Annemin ilacı için}
+> Dekont burada, bakın
+1 Dekont fotoğrafı para değildir. Hesabına bak.
+2 Üzücü bir sebep, kontrol etmeden davranasın diye.
+w Kendin hiçbir şey gönderme. Bankana sor: gerçek hatayı banka düzeltir.
+
+@free-puppy
+f Yavrular yuva arıyor
+a Geçen hafta açılmış sayfa
+> Bella 8 haftalık ve ücretsiz! Tek istediğimiz ona iyi bir aile
+> {1:Başka şehirde, siz sadece 2.500 TL nakliyeyi ödeyin}
+> {2:Çocuklu bir aile daha istiyor, lütfen bugün karar verin}
+1 Fotoğraftaki yavru yok. Bütün iş nakliye parası.
+2 Diğer aile seni acele ettirmek için var.
+w Önce hayvanı gör, sonra öde. Görmeden ödeme yok.
+
+@camera-threat
+f Bilinmeyen gönderen
+a {1:a77193@mailbox-free.example}
+s Seni kaydettim
+> Cihazına girdim ve {2:kameranla seni kaydettim}.
+> {3:48 saat içinde kripto cüzdanıma 30.000 TL gönder}, yoksa bütün rehberin görecek. Polise gitme.
+1 Aynı mektup milyonlarca adrese gitti.
+2 Ellerinde kayıt yok. Olsaydı gösterirlerdi.
+3 Bir kere ödeyenden yine isterler.
+w Ödeme ve cevap verme. Sil ve birine anlat. Bu konuda yalnız değilsin.
+
+@free-wifi
+c Havalimanındasın, ücretsiz Wi-Fi arıyorsun.
+f {1:airport-free-wifi.example}
+s Yolculara ücretsiz Wi-Fi
+> Bağlanmak için {2:e-posta adresinizi ve e-posta şifrenizi girin}.
+b Bağlan
+1 Herkes bir ağ açıp ona havalimanının adını verebilir.
+2 Wi-Fi için e-posta şifresi hiçbir zaman gerekmez.
+w Görevlilere ağlarının adını sor ya da mobil verini kullan.
+
+@family-subsidy
+f Aile Desteği 2027
+a {1:Sayfa 5 gün önce açıldı}
+s Her aileye devletten 15.000 TL
+> Sadece cumaya kadar! {2:Kart numaranızı ve mesajdaki kodu girin}, para bir saat içinde gelsin.
+b Ödemeyi al
+1 Devlet dairesi beş gün önce açılmaz.
+2 Sana para göndermek için telefonundaki koda gerek yok.
+w Ödemeleri devletin kendi sitesinde ara. Orada yoksa hiç yoktur.
+
+@miracle-cure
+f Bugün Sağlıklı Eklemler
+a Sponsorlu gönderi
+s Doktorlar bunu söylemiyor
+> {1:Tek kavanoz, yedi günde ağrı yok.} Ünlü bir profesör bile öneriyor!
+> {2:%80 indirim, son 14 kavanoz}
+b Hemen sipariş ver
+1 Herkesi bir haftada iyileştirse doktorun sana söylerdi.
+2 Kavanozlar hiç bitmez. Sıradaki ziyaretçi için sayaç baştan başlar.
+w İlaç almadan önce doktora ya da eczacıya sor. Bedava.
+
+@better-rate
+f Döviz, iyi kur
+a Rehberinde yok
+> Dolar mı alıyorsun, satıyor musun? {1:Benim kurum bütün bankalardan iyi}
+> {2:Önce sen gönder, bir dakika sonra ben.} Beş yıldır bu işteyim, herkes memnun
+1 Kimse para dağıtmaz. İyi kur yemdir.
+2 İlk gönderen kaybeder.
+w Tabelası, fişi ve adresi olan yerde döviz boz.
+
+@courier-code
+f Heron Post, kurye
+a Gelen arama
+> Merhaba, kuryeyim. Size bir paketim var.
+> Teslim etmek için siparişi onaylamam gerek.
+> {1:Şimdi bir mesaj gelecek, dört haneli kodu bana söyleyin}.
+> {2:Binanızın önündeyim, çabuk olun lütfen.}
+1 Kod paketin kodu değil. Senin hesabını açar.
+2 Yakındayım diyorlar ki düşünemeyesin.
+w Kuryeye kapın lazım, kodun değil. Kargo uygulamasına bak.
+
+@clinic-code
+f Şehir Kliniği
+a Gelen arama
+> İyi günler, klinikten arıyoruz. Elektronik sağlık kartınızın süresi bu hafta bitiyor.
+> Sıra beklemeyin diye telefonla yeniliyoruz.
+> {1:Mesajdaki kodu bana okuyun}, yeni kartınız hazır olsun.
+> {2:Yoksa aile hekiminizden kaydınız silinecek.}
+1 Hiçbir kliniğin telefonundaki koda ihtiyacı yok.
+2 Önce iyi davranır, sonra korkutur.
+w Kapat ve kliniği bildiğin numaradan ara.
+
+@app-update
+f Otter Bank
+> Yarından itibaren eski uygulama çalışmayacak. {1:Yeni sürümü buradan yükleyin:} {2:otterbank-app.example}
+1 Uygulamalar mesajdaki bağlantıdan değil, uygulama mağazasından güncellenir.
+2 Bankanın adresi bu değil. Gerçeği otterbank.example.
+w Bağlantıdan kurulan program mesajlarını okuyabilir. Sadece uygulama mağazasından güncelle.
+
+@inspector-call
+c Fotoğraf da isim de müdürünün.
+f Lale Şahin
+a {1:Yeni hesap, her zamanki numarası değil}
+> Günaydın. Bakanlıktan denetim var, gizli
+> {2:Bugün seni müfettiş Demir arayacak. Ne derse yap ve iş arkadaşlarına söyleme}
+1 Yeni bir hesaba herkes isim ve fotoğraf koyabilir.
+2 Birincisi seni ikincisine inanmaya hazırlar. İkisi de aynı çeteden.
+w Müdürünü ara ya da odasına git. Ondan sonra seni kimse aramaz.
+
+@car-abroad
+c İkinci el araba arıyorsun.
+f Mert, satıcı
+a Değerlendirmesi olmayan hesap
+> Araba sıfır gibi. {1:Yurt dışına taşındım, o yüzden bu kadar ucuz}
+> {2:25.000 TL nakliyeyi öde, bir hafta sonra kapında.} Beğenmezsen geri gönderirsin
+1 Fazla iyi bir fiyat için güzel bir açıklama.
+2 Yalnızca fotoğrafta gördüğün bir arabaya para ödersin.
+w Gör, sür, belgelerine bak ve ancak ondan sonra öde.
+
+@renewal-call
+f Lynx Antivirus
+a billing@{1:lynx-invoice.example}
+s Ödeme alındı: 13.999 TL
+> Teşekkürler! Aboneliğiniz üç yıl için yenilendi.
+> {2:Siz sipariş vermediyseniz paranızı geri almak için 24 saat içinde arayın: 0850 …}
+1 Kimse para çekmedi. Hesabına bak.
+2 Tuzak o numara. "Parayı iade etmek için" ekranını görmek isteyecekler.
+w E-postadaki numarayı arama. Önce bankana bak.
+
+@voice-message
+f Bilinmeyen numara
+> 1 yeni sesli mesajınız var (0:42). Dinleyin: {1:voice-msg-77.example}
+1 Sesli mesajlar telefonunda ya da mesajlaşma uygulamanda durur, yabancı bir sitede değil.
+w Merak da bir teldir. Sana gerçekten ihtiyacı olan yeniden arar.
+
+@game-coins
+c Bu mesajı sana çocuğun gösteriyor.
+f Coins4Free
+a Rehberinde yok
+> Oyunun için 10.000 jeton kazandın!
+> {1:Gerçek biri olduğunu kanıtlamak için anne ya da babanın kart numarasını gir.} {2:Onlara söyleme, sürpriz olsun}
+1 Kimse kart numarasıyla gerçek olduğunu kanıtlamaz.
+2 Çocuğa ailesinden bir şey saklamayı öğreten kötü niyetlidir.
+w Gösterdiği için çocuğuna teşekkür et. Yapılması gereken tam da bu.
+
+@viewing-fee
+c Bir ilanda güzel bir ev buldun.
+f Emlakçı Polat
+a Bu ay açılmış hesap
+> Evet, boş, bugün 18:00'de görebilirsiniz
+> {1:Çok kişi gelmediği için ziyaretten 1.000 TL kapora alıyoruz. Sonra iade ederim}
+> {2:15 dakika içinde gönderin, yoksa saatinizi başkasına veririm}
+1 Gerçek emlakçı sen bakınca değil, taşınınca kazanır.
+2 On beş dakika, ofisi araştıramayasın diye.
+w Evi ve sözleşmeyi görmeden hiçbir şey ödeme.
+
+@doctor-call
+f Şehir Hastanesi
+a Gelen arama
+> Deniz siz misiniz? Ben nöbetçi doktorum. Annenizi az önce bize getirdiler.
+> Durumu ağır. {1:Hastanede olmayan bir ilaca ihtiyacı var.}
+> {2:Şimdi 28.000 TL gönderirseniz kuryemiz hemen alacak.}
+> {3:Telefona gelemez.}
+1 Hastane önce tedavi eder. Telefonla para toplamaz.
+2 Kişisel bir kart ve acele. Hastaneler böyle çalışmaz.
+3 İşte kontrol etmen gereken tam da bu.
+w Anneni ara. Açmazsa hastanenin numarasını kendin bul ve onu sor.
+
+@photos-deleted
+f Bulut Depolama
+a {1:alert@cloud-storage-renew.example}
+s 4.218 fotoğrafınız bu gece silinecek
+> Ödemeniz geçmedi. {2:6 saat içinde kartınızı güncelleyin}, yoksa bütün fotoğraflarınız sonsuza dek kaybolur.
+b Fotoğraflarımı kurtar
+1 Kullandığın hizmetin adresi bu değil.
+2 Gerçek hizmetler haftalarca bekler ve birkaç kere yazar.
+w Depolama uygulamasını kendin aç. Sorun varsa orada görürsün.
+
+@closed-presale
+c Geçen ay internetteki bir grupta tanıştığın biri.
+f Kerem
+a Rehberinde kayıtlı
+> Söylememem lazım ama {1:yarın yeni bir coin çıkıyor, on katına çıkacak}
+> Sana yer ayırdım, en az 15.000 TL. {2:Bu gece kapanıyor}
+1 Yarının fiyatını kimse bilmez. Bilen de paylaşmaz.
+2 Kapanan kapı insanı koşturur.
+w Yeni bir arkadaştan gizli tüyo eski bir numaradır. Bırak sensiz yükselsin.
+
+@parcel-late
+c Pazartesi günü ayakkabı sipariş ettin.
+f Heron Post
+a info@{1:heronpost.example}
+s Paketiniz gecikecek
+> Özür dileriz: paketiniz çarşamba değil, cuma günü gelecek. {2:Bir şey yapmanıza gerek yok.}
+1 Şirketin tam adresi.
+2 Ödeme yok, bağlantı yok, sadece bir özür.
+w Hiçbir şey istemeyen kötü haber genelde doğrudur.
+
+@bank-sunday
+f Otter Bank
+> Pazar günü 02:00 ile 05:00 arasında bakım nedeniyle uygulamamız çalışmayacak. {1:Kartlar her zamanki gibi çalışır.}
+1 Bir şey bildiriyor ve karşılığında bir şey istemiyor.
+w Duyuru saldırı değildir. Pazar gecesi rahat uyu.
+
+@dentist
+c Yarın randevun var.
+f Dr. Weber Diş Kliniği
+> Yarın 11:15'te sizi bekliyoruz. {1:Gelemeyecekseniz lütfen kliniği arayın.}
+1 Doğru gün, bağlantı yok ve numarayı zaten biliyorsun.
+w Yalnızca diş hekiminin bildiğini biliyor ve bir şey istemiyor.
+
+@birthday
+f Merve
+a Rehberinde kayıtlı, her zamanki numarası
+> Cumartesi yedide bendeyiz! {1:Bir şey getirme, sadece aç gel}
+1 Para yok, bağlantı yok, sadece pasta var.
+w Bazı mesajlar sadece güzeldir. Git.
+
+@dad-shop
+f Baba
+a Rehberinde kayıtlı, her zamanki numarası
+> Selam, benim. Marketteyim, senin sütünden kalmamış.
+> Ötekini mi alayım, köşedeki markete mi gideyim?
+> {1:Hat kesilirse beni sen ara.}
+1 Kendi numarası, kendi sesi, sütle ilgili bir soru ve onu sen de arayabilirsin.
+w Bildiğin numarayı her zaman geri arayabilirsin. Baban sevinir.
+
+@interview
+c Geçen hafta Birch & Co'daki bir işe başvurdun.
+f Nina Hall, Birch & Co
+a nina.hall@{1:birch-co.example}
+s Perşembe günü görüşme
+> Başvurunuz için teşekkürler. Sizinle {2:perşembe 14:00'te ofisimizde} tanışmak isteriz.
+> {3:Danışma için kimliğinizi yanınıza alın.} Saat uymazsa bu e-postayı yanıtlamanız yeterli.
+1 Şirketin kendi adresi.
+2 Seni görmek istiyorlar, hem de gerçek bir yerde.
+3 Kimliğini orada gösterirsin. Kimse göndermeni istemiyor.
+w Gerçek işveren paranı değil, zamanını ister.
+
+@shared-folder
+f Satıştan Sami
+a Rehberinde kayıtlı, iş arkadaşın
+> Cuma günkü fotoğraflar ekip klasöründe, {1:her zamanki yerde}
+> 12 numaraya bak, harika
+1 Bağlantı yok. Klasörü biliyorsun, kendin açarsın.
+w Arkadaşın bağlantı gönderseydi kısa bir soru yeterdi.
+
+@tax-deadline
+c Vergi dairesinin gerçek adresi tax.gov.example.
+f Vergi Dairesi
+> Hatırlatma: beyannameniz için son gün 31 Mart. {1:Hesabınıza tax.gov.example adresinden girin.}
+1 Gerçek adres, kendin yazabilesin diye açıkça verilmiş.
+w Haftalarca süre ve hiç tehdit yok. Gerçek kurum böyle konuşur.
+
+@planned-outage
+f Şehir Elektrik
+> Planlı çalışma: salı günü 10:00 ile 14:00 arasında Meşe Sokak'ta elektrik olmayacak. {1:Verdiğimiz rahatsızlık için özür dileriz.}
+1 Fatura yok, ödeme yok. Sadece bir tarih.
+w Telefonunu pazartesi akşamından şarj et.
+
+@hotel-welcome
+c Bu oteli gelecek hafta için ayırttın. Mesaj rezervasyon sohbetinde.
+f Otel Linden
+a Stork Travel sohbeti
+> Sizi bekliyoruz! Giriş saat 14:00'ten itibaren
+> {1:Rezervasyonda seçtiğiniz gibi ödemeyi otelde yapacaksınız.} Otopark yeri ister misiniz?
+1 Şimdi ödenecek bir şey yok ve rezervasyonunla uyuşuyor.
+w Gerçek otel kartını değil, ne zaman geleceğini sorar.
+
+@jacket-refund
+c Geçen hafta mağazaya bir ceket iade ettin.
+f Magpie Market
+a returns@{1:magpie.example}
+s İadeniz yolda
+> Ceketinizi aldık. {2:1.450 TL, ödeme yaptığınız karta} 3 ile 5 gün içinde geri yatacak.
+> Bir şey yapmanıza gerek yok.
+1 Mağazanın tam adresi.
+2 Aynı karta. Bu yüzden numarasını sormuyorlar.
+w Gerçek iade geri dönüş yolunu kendi bulur.
+
+@operator-offer
+f Badger Mobile
+a Gelen arama
+> Merhaba, Badger Mobile. Size uyabilecek daha ucuz bir tarifemiz var.
+> Sadece bilgi veriyorum. {1:Telefonda hiçbir şeyi değiştirmiyorum, bir koda da ihtiyacım yok.}
+> {2:Beğenirseniz uygulamadan ya da mağazamızdan seçebilirsiniz.}
+1 Dolandırıcının koduna ihtiyacı vardır. Bu kişi istemiyor.
+2 Kararı sen verirsin, sonra ve kendi başına.
+w Can sıkıcı ama dürüst. Bunları da kapatabilirsin.
+
+@new-card
+f Otter Bank
+a service@{1:otterbank.example}
+s Yeni kartınız hazır
+> Kartınızın süresi nisanda doluyor. Yenisi Değirmen Sokağı şubemizde sizi bekliyor.
+> {2:Kimliğinizle gelin. Kart şifrenizi sormayacağız.}
+1 Bankanın tam adresi.
+2 Oraya kendin gidiyorsun ve neyi asla sormayacaklarını söylüyorlar.
+w E-postaya inanmak zorunda değilsin. Şubeye sor.
+
+@charity-report
+c Bu hayvan barınağına her ay 100 TL veriyorsun.
+f Dört Pati Barınağı
+a news@{1:fourpaws-shelter.example}
+s Şubatta neler yaptık
+> Sayende 23 köpek yuva buldu. {2:Raporun tamamı sitemizde.}
+> Yanımızda olduğun için teşekkürler!
+1 Bağışlarından bildiğin adres.
+2 Parayla ne yaptıklarını gösteriyorlar ve daha fazlasını istemiyorlar.
+w Dürüst bir kurum kontrol edilmekten memnun olur.
+
+@paper-form
+c Bu, çocuğunun sınıfının veli grubu.
+f Ayşe Hoca, sınıf öğretmeni
+a Her zamanki numarası
+> Sevgili veliler, bugün çocukların çantasına gezi için bir izin kâğıdı koydum
+> {1:Lütfen kâğıdı imzalayıp perşembeye kadar geri verin}
+1 Çantada bir kâğıt. Basılacak bir şey yok.
+w Emin değilsen çantaya bak.
+
+@platform-four
+c İstasyonda trenini bekliyorsun.
+f Şehir Demiryolları
+> 15:20 treniniz 2. perondan değil, 4. perondan kalkacak. {1:Lütfen panoya da bakın.}
+1 Seni panoya yönlendiriyor, orada kendin kontrol edebilirsin.
+w Faydalı ve kontrolü kolay. Acele et, bu kez haklı bir sebeple.

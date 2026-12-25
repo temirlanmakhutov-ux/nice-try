@@ -595,3 +595,382 @@ a En tus contactos
 > ¡Hola! Mañana no habrá agua de 10 a 12, {1:el aviso está junto al ascensor}
 1 Puedes ir a ver el aviso con tus propios ojos.
 w Es fácil confiar en lo que puedes comprobar tú mismo.
+
+@video-boss
+c Una videollamada. Ves a tu directora y a dos compañeros.
+f Laura Stein, directora
+a Videollamada entrante
+> Hola, gracias por conectarte. {1:Por ahora esto queda entre nosotros.}
+> Vamos a comprar una empresa y {2:el primer pago tiene que salir hoy}. Te mando los datos de la cuenta.
+> Sé que no es lo habitual, pero cuento contigo.
+1 Un pago secreto es un pago que nadie puede detener.
+2 Los grandes negocios no dependen de una persona y una tarde.
+w Las caras se pueden falsificar en directo. Cuelga y llama a tu directora al número de siempre.
+
+@cruise-job
+c Enviaste tu currículum a varias webs de empleo.
+f Blue Fjord Cruises, personal
+a jobs@{1:bluefjord-career.example}
+s ¡Estás contratado!
+> {2:Nos gustó tu currículum, no hace falta entrevista.} Ganarás $4.800 al mes, con comida y camarote incluidos.
+> {3:Paga $240 por el visado y el uniforme} en dos días. Te los devolvemos con el primer sueldo.
+1 Busca tú la empresa. Su web real tiene otra dirección.
+2 Nadie contrata a un desconocido sin hablar con él.
+3 Es la empresa quien te paga a ti, no al revés.
+w Si un trabajo cuesta dinero antes de empezar, no hay trabajo.
+
+@sold-out
+c Las entradas para el concierto están agotadas.
+f Entradas de última hora
+a Página con 12 seguidores
+> Dos entradas, primera fila, mi amigo está enfermo. {1:Al mismo precio que en taquilla}
+> {2:Solo transferencia, no me da tiempo a quedar.} Ya me escriben tres personas
+1 Una primera fila a precio normal está ahí para apagar tus dudas.
+2 El dinero que transfieres a un desconocido no vuelve.
+w Compra en la reventa oficial. La foto de una entrada se puede vender cien veces.
+
+@page-strike
+f {1:Soporte de Pixi}
+a Solicitud de mensaje
+> Tu página ha infringido los derechos de autor y {2:será eliminada en 24 horas}
+> Si crees que es un error, reclama aquí: {3:pixi-appeal.example}
+1 La propia red no te escribe desde una cuenta normal.
+2 Perder años de fotos asusta. Ese es el plan.
+3 La página te pedirá la contraseña y entonces la cuenta será suya.
+w Mira los avisos solo en los ajustes de la propia aplicación.
+
+@loan-approved
+f QuickCredit
+> ¡Tu préstamo de $5.000 al 0 % está aprobado! {1:Paga $35 de seguro} {2:hoy} y recibe el dinero en 10 minutos
+1 Un prestamista real descuenta sus gastos del préstamo.
+2 Te meten prisa porque mañana le preguntarías a alguien.
+w ¿No pediste ningún préstamo? Entonces nadie lo ha aprobado.
+
+@overpaid
+c Vendiste una mesa por internet por $120.
+f Compradora
+a Cuenta nueva
+> ¡Hola! Ya envié el dinero, pero {1:por error transferí $720 en vez de $120}
+> {2:¿Me puedes devolver los $600? Son para la medicina de mi madre}
+> Aquí está el recibo, mira
+1 La foto de un recibo no es dinero. Mira tu cuenta.
+2 Un motivo triste, para que actúes antes de comprobar.
+w No devuelvas nada tú. Pregunta a tu banco: un error de verdad lo corrige el banco.
+
+@free-puppy
+f Cachorros buscan hogar
+a Página creada la semana pasada
+> Bella tiene 8 semanas y es gratis. Solo queremos una buena familia para ella
+> {1:Está en otra ciudad, así que solo pagas $90 por el transporte}
+> {2:También la pide una familia con niños, decide hoy, por favor}
+1 El cachorro de la foto no existe. El transporte es todo el negocio.
+2 La otra familia está ahí para meterte prisa.
+w Primero ve al animal y luego paga. Sin visita no hay pago.
+
+@camera-threat
+f Remitente desconocido
+a {1:a77193@mailbox-free.example}
+s Te he grabado
+> Entré en tu dispositivo y {2:te grabé con tu cámara}.
+> {3:Envía $900 a mi billetera de criptomonedas en 48 horas} o lo verán todos tus contactos. No vayas a la policía.
+1 La misma carta llegó a millones de direcciones.
+2 No tienen ninguna grabación. Si la tuvieran, te la enseñarían.
+3 A quien paga una vez le vuelven a pedir.
+w No pagues ni contestes. Bórralo y cuéntaselo a alguien. No estás solo en esto.
+
+@free-wifi
+c Estás en el aeropuerto y buscas wifi gratis.
+f {1:airport-free-wifi.example}
+s Wifi gratis para pasajeros
+> Para conectarte, {2:entra con tu correo y la contraseña de tu correo}.
+b Conectar
+1 Cualquiera puede abrir una red y ponerle el nombre del aeropuerto.
+2 El wifi nunca necesita la contraseña de tu correo.
+w Pregunta al personal cómo se llama su red o usa tus datos móviles.
+
+@family-subsidy
+f Ayuda a las familias 2027
+a {1:Página creada hace 5 días}
+s Cada familia recibe $500 del Estado
+> ¡Solo hasta el viernes! {2:Escribe el número de tu tarjeta y el código del mensaje} y el dinero llega en una hora.
+b Recibir la ayuda
+1 Una oficina del Estado no se abre hace cinco días.
+2 Para enviarte dinero, nadie necesita un código de tu teléfono.
+w Busca las ayudas en la web del Estado. Si no están allí, no existen.
+
+@miracle-cure
+f Articulaciones sanas hoy
+a Publicación patrocinada
+s Los médicos se callan esto
+> {1:Un frasco y el dolor desaparece en siete días.} ¡Hasta un profesor famoso lo recomienda!
+> {2:80 % de descuento, quedan solo 14 frascos}
+b Pedir ahora
+1 Si curara a todos en una semana, te lo diría tu médico.
+2 Los frascos no se acaban nunca. Para el siguiente visitante, el contador empieza otra vez.
+w Antes de comprar un remedio, pregunta a un médico o en la farmacia. Es gratis.
+
+@better-rate
+f Cambio, buen precio
+a No está en tus contactos
+> ¿Compras o vendes dólares? {1:Mi cambio es mejor que el de cualquier banco}
+> {2:Primero transfieres tú y un minuto después yo.} Llevo cinco años en esto, todos contentos
+1 Nadie regala dinero. El buen cambio es el cebo.
+2 Quien envía primero, pierde.
+w Cambia dinero donde haya un letrero, un recibo y una dirección.
+
+@courier-code
+f Heron Post, repartidor
+a Llamada entrante
+> Hola, soy el repartidor. Tengo un paquete para usted.
+> Para entregarlo tengo que confirmar su pedido.
+> {1:Ahora le llega un mensaje, dígame los cuatro números}.
+> {2:Ya estoy en su edificio, rápido, por favor.}
+1 El código no es de un paquete. Abre tu cuenta.
+2 Dicen que están cerca para que no pienses.
+w Un repartidor necesita tu puerta, no tu código. Mira en la aplicación del envío.
+
+@clinic-code
+f Clínica Municipal
+a Llamada entrante
+> Buenas tardes, le llamamos de la clínica. Su tarjeta sanitaria electrónica caduca esta semana.
+> La renovamos por teléfono para que no haga cola.
+> {1:Léame el código del mensaje} y su nueva tarjeta está lista.
+> {2:Si no, perderá a su médico de cabecera.}
+1 Ninguna clínica necesita un código de tu teléfono.
+2 Primero son amables y luego te asustan.
+w Cuelga y llama a la clínica al número que conoces.
+
+@app-update
+f Otter Bank
+> Desde mañana la aplicación antigua dejará de funcionar. {1:Instala aquí la nueva versión:} {2:otterbank-app.example}
+1 Las aplicaciones se actualizan en la tienda, nunca con el enlace de un mensaje.
+2 No es la dirección del banco. La real es otterbank.example.
+w Un programa de un enlace puede leer tus mensajes. Actualiza solo en la tienda de aplicaciones.
+
+@inspector-call
+c La foto y el nombre son los de tu directora.
+f Laura Stein
+a {1:Cuenta nueva, no es su número de siempre}
+> Buenos días. Tenemos una inspección del ministerio, es confidencial
+> {2:Hoy te llamará el inspector Moreno. Haz todo lo que te diga y no se lo cuentes a tus compañeros}
+1 Cualquiera puede poner un nombre y una foto en una cuenta nueva.
+2 El primero te prepara para creer al segundo. Los dos son de la misma banda.
+w Llama a tu directora o pasa por su despacho. Después ya no te llamará nadie.
+
+@car-abroad
+c Buscas un coche de segunda mano.
+f Marcos, vendedor
+a Cuenta sin opiniones
+> El coche está como nuevo. {1:Me he ido al extranjero, por eso es tan barato}
+> {2:Paga el envío, $700, y en una semana lo tienes en tu puerta.} Si no te gusta, lo devuelves
+1 Una buena razón para un precio demasiado bueno.
+2 Pagarías por un coche que solo has visto en fotos.
+w Míralo, condúcelo, revisa los papeles y solo entonces paga.
+
+@renewal-call
+f Lynx Antivirus
+a billing@{1:lynx-invoice.example}
+s Pago recibido: $399,99
+> ¡Gracias! Tu suscripción se ha renovado por tres años.
+> {2:Si no la pediste, llámanos en 24 horas para recuperar tu dinero: 1-800-…}
+1 Nadie ha cobrado nada. Mira tu cuenta.
+2 La trampa es el número. "Para devolverte el dinero" te pedirán ver tu pantalla.
+w No llames al número del correo. Mira primero tu banco.
+
+@voice-message
+f Número desconocido
+> Tienes 1 mensaje de voz nuevo (0:42). Escúchalo: {1:voice-msg-77.example}
+1 Los mensajes de voz están en tu teléfono o tu mensajería, no en una web desconocida.
+w La curiosidad también es una cuerda. Quien de verdad te necesite volverá a llamar.
+
+@game-coins
+c Tu hijo te enseña este mensaje.
+f Coins4Free
+a No está en tus contactos
+> ¡Has ganado 10.000 monedas para tu juego!
+> {1:Escribe el número de la tarjeta de tus padres para demostrar que eres real.} {2:No se lo digas, es una sorpresa}
+1 Nadie demuestra que es real con el número de una tarjeta.
+2 Quien enseña a un niño a guardar secretos a sus padres no trama nada bueno.
+w Dale las gracias a tu hijo por enseñártelo. Eso es justo lo que hay que hacer.
+
+@viewing-fee
+c Has encontrado un buen piso en un anuncio.
+f Pablo, agente
+a Cuenta de este mes
+> Sí, está libre, puedes verlo hoy a las 18:00
+> {1:Mucha gente no viene, por eso la visita lleva un depósito de $30. Luego te lo devuelvo}
+> {2:Envíalo en 15 minutos o le doy tu hora a otra persona}
+1 Un agente de verdad gana cuando te mudas, no cuando miras.
+2 Quince minutos, para que no busques la agencia.
+w No pagues nada antes de ver el piso y el contrato.
+
+@doctor-call
+f Hospital Municipal
+a Llamada entrante
+> ¿Es usted Álex? Soy el médico de guardia. Acaban de traer a su madre.
+> Está grave. {1:Necesita una medicina que no tenemos en el hospital.}
+> {2:Nuestro mensajero la compra enseguida si transfiere $850 ahora.}
+> {3:Ella no puede ponerse al teléfono.}
+1 Un hospital primero atiende. No pide dinero por teléfono.
+2 Una tarjeta privada y mucha prisa. Los hospitales no trabajan así.
+3 Eso es justo lo que tienes que comprobar.
+w Llama a tu madre. Si no contesta, busca tú el número del hospital y pregunta por ella.
+
+@photos-deleted
+f Almacenamiento en la nube
+a {1:alert@cloud-storage-renew.example}
+s Tus 4.218 fotos se borrarán esta noche
+> Tu pago no se ha realizado. {2:Actualiza tu tarjeta en 6 horas} o todas tus fotos desaparecerán para siempre.
+b Salvar mis fotos
+1 No es la dirección del servicio que usas.
+2 Los servicios reales esperan semanas y escriben varias veces.
+w Abre tú la aplicación. Si hay un problema, lo verás allí.
+
+@closed-presale
+c Alguien que conociste el mes pasado en un grupo de internet.
+f Kevin
+a En tus contactos
+> No debería contarlo, pero {1:mañana sale una moneda nueva y subirá diez veces}
+> Te he guardado un sitio, mínimo $500. {2:Se cierra esta noche}
+1 Nadie sabe el precio de mañana. Quien lo sabe no lo comparte.
+2 Una puerta que se cierra hace correr a la gente.
+w El consejo secreto de un amigo nuevo es un truco viejo. Que suba sin ti.
+
+@parcel-late
+c El lunes pediste unos zapatos.
+f Heron Post
+a info@{1:heronpost.example}
+s Tu paquete llegará tarde
+> Lo sentimos: tu paquete llegará el viernes, no el miércoles. {2:No tienes que hacer nada.}
+1 La dirección exacta de la empresa.
+2 Ni pago ni enlace, solo una disculpa.
+w Una mala noticia que no pide nada suele ser verdad.
+
+@bank-sunday
+f Otter Bank
+> El domingo de 02:00 a 05:00 nuestra aplicación no funcionará por mantenimiento. {1:Las tarjetas funcionan como siempre.}
+1 Te informan de algo y no quieren nada.
+w Un aviso no es un ataque. Duerme bien el domingo.
+
+@dentist
+c Mañana tienes una cita.
+f Consulta del doctor Weber
+> Te esperamos mañana a las 11:15. {1:Si no puedes venir, llama a la consulta, por favor.}
+1 El día correcto, sin enlace, y el número ya lo tienes.
+w Sabe lo que solo sabe tu dentista y no pide nada.
+
+@birthday
+f Marta
+a En tus contactos, su número de siempre
+> ¡El sábado a las siete en mi casa! {1:No traigas nada, solo ven con hambre}
+1 Ni dinero ni enlaces, solo tarta.
+w Hay mensajes que simplemente son bonitos. Ve.
+
+@dad-shop
+f Papá
+a En tus contactos, su número de siempre
+> Hola, soy yo. Estoy en la tienda y no tienen tu leche.
+> ¿Cojo la otra o voy a la tienda de la esquina?
+> {1:Si se corta, llámame tú.}
+1 Su número, su voz, una pregunta sobre la leche, y puedes llamarlo tú.
+w Siempre puedes llamar al número que conoces. Papá se alegrará.
+
+@interview
+c La semana pasada te presentaste a un puesto en Birch & Co.
+f Nina Hall, Birch & Co
+a nina.hall@{1:birch-co.example}
+s Entrevista el jueves
+> Gracias por tu candidatura. Nos gustaría conocerte {2:en nuestra oficina el jueves a las 14:00}.
+> {3:Trae tu documento de identidad para la recepción.} Si no te viene bien, responde a este correo.
+1 La dirección real de la empresa.
+2 Quieren verte, y en un lugar de verdad.
+3 El documento lo enseñas allí. Nadie te pide que lo envíes.
+w Una empresa de verdad quiere tu tiempo, no tu dinero.
+
+@shared-folder
+f Samuel, de ventas
+a En tus contactos, compañero
+> Las fotos del viernes están en la carpeta del equipo, {1:la de siempre}
+> Mira la número 12, es genial
+1 Ningún enlace. Conoces la carpeta y la abres tú.
+w Si un compañero te mandara un enlace, bastaría una pregunta corta.
+
+@tax-deadline
+c La dirección real de Hacienda es tax.gov.example.
+f Oficina de Impuestos
+> Recordatorio: el último día para tu declaración es el 31 de marzo. {1:Entra en tu cuenta en tax.gov.example.}
+1 La dirección real, escrita para que la pongas tú.
+w Semanas de margen y ninguna amenaza. Así habla una oficina.
+
+@planned-outage
+f Electricidad Municipal
+> Obras previstas: el martes de 10:00 a 14:00 no habrá luz en la calle del Roble. {1:Perdonen las molestias.}
+1 Ni factura ni pago. Solo una fecha.
+w Carga el móvil el lunes por la noche.
+
+@hotel-welcome
+c Reservaste este hotel para la semana que viene. El mensaje está en el chat de la reserva.
+f Hotel Linden
+a Chat de Stork Travel
+> ¡Le esperamos! Puede entrar a partir de las 14:00
+> {1:Paga en el hotel, como eligió al reservar.} ¿Necesita plaza de aparcamiento?
+1 Ahora no hay nada que pagar y encaja con tu reserva.
+w Un hotel de verdad pregunta cuándo llegas, no por tu tarjeta.
+
+@jacket-refund
+c La semana pasada devolviste una chaqueta a la tienda.
+f Magpie Market
+a returns@{1:magpie.example}
+s Tu reembolso está en camino
+> Hemos recibido tu chaqueta. {2:Los $45,00 volverán a la tarjeta con la que pagaste} en 3 a 5 días.
+> No tienes que hacer nada.
+1 La dirección exacta de la tienda.
+2 A la misma tarjeta. Por eso no te piden el número.
+w Un reembolso real encuentra solo el camino de vuelta.
+
+@operator-offer
+f Badger Mobile
+a Llamada entrante
+> Hola, Badger Mobile. Tenemos una tarifa más barata que quizá le interese.
+> Solo le informo. {1:Por teléfono no cambio nada y no necesito ningún código.}
+> {2:Si le gusta, elíjala en la aplicación o en una de nuestras tiendas.}
+1 Un estafador necesita tu código. Esta persona lo rechaza.
+2 Decides tú, más tarde y por tu cuenta.
+w Pesado pero honesto. A estos también puedes colgarles.
+
+@new-card
+f Otter Bank
+a service@{1:otterbank.example}
+s Tu nueva tarjeta está lista
+> Tu tarjeta caduca en abril. La nueva te espera en la oficina de la calle del Molino.
+> {2:Trae tu documento de identidad. No te pediremos el PIN.}
+1 La dirección exacta del banco.
+2 Vas tú, y te dicen lo que nunca te pedirán.
+w No tienes que creer el correo. Pregunta en la oficina.
+
+@charity-report
+c Das $5 al mes a este refugio de animales.
+f Refugio Cuatro Patas
+a news@{1:fourpaws-shelter.example}
+s Lo que hicimos en febrero
+> Gracias a ti, 23 perros han encontrado casa. {2:El informe completo está en nuestra web.}
+> ¡Gracias por estar con nosotros!
+1 La dirección que conoces de tus donaciones.
+2 Enseñan en qué gastaron el dinero y no piden más.
+w Una organización honesta se alegra de que la comprueben.
+
+@paper-form
+c Es el chat de padres de la clase de tu hijo.
+f Señora Reyes, tutora
+a Su número de siempre
+> Queridos padres, hoy he puesto en las mochilas una autorización para la excursión
+> {1:Fírmenla en papel y devuélvanla antes del jueves, por favor}
+1 Un papel en una mochila. Nada que pulsar.
+w Si dudas, mira en la mochila.
+
+@platform-four
+c Estás en la estación, esperando tu tren.
+f Ferrocarriles de la Ciudad
+> Tu tren de las 15:20 sale de la vía 4, no de la vía 2. {1:Mira también el panel, por favor.}
+1 Te manda al panel, donde puedes comprobarlo tú.
+w Útil y fácil de comprobar. Date prisa, esta vez con motivo.

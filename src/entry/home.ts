@@ -1,4 +1,5 @@
 import { windowOf, wordsFor } from '../core/family.ts';
+import { load } from '../core/store.ts';
 import { loadApp, loadWords } from '../ui/i18n.ts';
 import { offline } from '../ui/boot.ts';
 import { $, calm } from '../ui/dom.ts';
@@ -15,7 +16,7 @@ const answer = async (stamped: boolean): Promise<void> => {
   const bubble = $('.demo-msg', demo);
   bubble.append(stamped ? stamp(app.stamp, 'try', -9) : stamp(app.stampScam, 'scam', -9));
   bubble.classList.add('revealed', 'is-scam');
-  const sound = new Sound(true);
+  const sound = new Sound(load().sound);
   if (stamped) { sound.stamp(); sound.good(); } else sound.bad();
   demo.querySelectorAll<HTMLElement>('.choice').forEach((el) => { el.hidden = true; });
   const after = $(stamped ? '.after-caught' : '.after-fooled', demo);

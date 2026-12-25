@@ -43,6 +43,6 @@ test('scene text: marks become spans, mistakes are reported', () => {
   assert.throws(() => parseScenes('@a\nz what'));
 });
 
-test('all languages tell the same 60 stories and use only impossible addresses', () => {
+test('all languages tell the same stories and use only impossible addresses', () => {
   assert.deepEqual(contentProblems(), []);
 });

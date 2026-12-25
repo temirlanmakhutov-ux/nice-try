@@ -31,31 +31,27 @@ void boot(async (app, host) => {
   const create = (): void => {
     if (intro) intro.hidden = false;
     const rows = h('div', { class: 'names' });
-    const who = h('div', { class: 'who-am-i', role: 'radiogroup', 'aria-label': t.me });
     const error = h('p', { class: 'status', role: 'alert' });
+    const own = h('input', { id: 'own', type: 'text', maxlength: '18', autocomplete: 'off', autocapitalize: 'words', 'aria-describedby': 'own-hint' });
     const names: string[] = [...t.examples];
-    let me = names.length - 1;
     const draw = (): void => {
       rows.replaceChildren(...names.map((n, i) => h('div', { class: 'name-row' },
-        h('input', { type: 'text', value: n, maxlength: '18', 'aria-label': fmt(t.name, { n: i + 1 }), autocomplete: 'off', autocapitalize: 'words', input: (e) => { names[i] = (e.target as HTMLInputElement).value; pick(); } }),
-        names.length > 2 && h('button', { type: 'button', class: 'plain', 'aria-label': fmt(t.remove, { name: n || i + 1 }), click: () => { names.splice(i, 1); if (me >= names.length || me > i) me -= 1; me = Math.max(0, me); draw(); } }, '×'))));
-      if (names.length < 8) rows.append(h('button', { type: 'button', class: 'link', click: () => { names.push(''); draw(); rows.querySelectorAll('input')[names.length - 1]?.focus(); } }, t.add));
-      pick();
-    };
-    const pick = (): void => {
-      who.replaceChildren(...names.map((n, i) => cleanName(n) && h('label', null, h('input', { type: 'radio', name: 'me', value: i, checked: i === me, change: () => { me = i; } }), h('span', null, cleanName(n)))).filter((x) => !!x) as HTMLElement[]);
+        h('input', { type: 'text', value: n, maxlength: '18', 'aria-label': fmt(t.name, { n: i + 1 }), autocomplete: 'off', autocapitalize: 'words', input: (e) => { names[i] = (e.target as HTMLInputElement).value; } }),
+        names.length > 1 && h('button', { type: 'button', class: 'plain', 'aria-label': fmt(t.remove, { name: n || i + 1 }), click: () => { names.splice(i, 1); draw(); } }, '×'))));
+      if (names.length < 7) rows.append(h('button', { type: 'button', class: 'link', click: () => { names.push(''); draw(); rows.querySelectorAll('input')[names.length - 1]?.focus(); } }, t.add));
     };
     draw();
     page('family-new',
       h('form', { submit: (e) => {
         e.preventDefault();
-        const filled = names.map((n, i) => ({ n: cleanName(n), me: i === me })).filter((x) => x.n);
-        if (filled.length < 2) { error.textContent = t.needTwo; return; }
-        const f = newFamily(filled.map((x) => x.n), Math.max(0, filled.findIndex((x) => x.me)));
+        const others = names.map(cleanName).filter(Boolean);
+        const mine = cleanName(own.value);
+        if (!mine || !others.length) { error.textContent = t.needTwo; (mine ? rows.querySelector('input') : own)?.focus(); return; }
+        const f = newFamily([mine, ...others], 0);
         saveFamily(f);
         void navigator.storage?.persist?.();
         void invite(f);
-      } }, h('h2', null, t.names), h('p', null, t.namesHint), rows, h('h2', null, t.me), who, error, h('button', { type: 'submit', class: 'big next' }, t.create)),
+      } }, h('h2', null, h('label', { for: 'own' }, t.own)), h('div', { class: 'own' }, own), h('p', { id: 'own-hint' }, t.ownHint), h('h2', null, t.names), h('p', null, t.namesHint), rows, error, h('button', { type: 'submit', class: 'big next' }, t.create)),
       h('form', { class: 'paste', submit: (e) => {
         e.preventDefault();
         const input = (e.target as HTMLFormElement).querySelector('input')!;

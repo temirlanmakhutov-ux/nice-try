@@ -6,7 +6,8 @@ import { parseScenes, plain } from '../src/core/parse.ts';
 import { SCENES } from '../src/content/scenes.ts';
 import { LANGS } from '../src/core/types.ts';
 
-const flags = (s: string) => check(s).found.map((f) => f.flag);
+/** A plain link is a weak sign by itself and is tested on its own. */
+const flags = (s: string) => check(s).found.map((f) => f.flag).filter((f) => f !== 'link');
 
 test('our own scenes: most scams are flagged, most real messages are left alone', () => {
   for (const lang of LANGS) {
@@ -38,6 +39,11 @@ test('addresses', () => {
   assert.ok(flags('bit.ly/3xYz').includes('short'));
   assert.ok(flags('claim-now.top').includes('cheapaddress'));
   for (const ok of ['www.amazon.com.tr', 'https://www.google.kz/maps', 'support@apple.com', 'pages.ebay.com', 'grapple.com', 'applebees.com', 'pineapple.org', 'steamboat.net', 'dhl.de', 'booking.com', 'turkiye.gov.tr', 'meet at 14.30 on 12.05.2027']) assert.deepEqual(flags(ok), [], ok);
+});
+
+test('an ordinary link only asks for care', () => {
+  assert.deepEqual(check('See example.org for details'), { found: [{ flag: 'link', quote: 'example.org' }], level: 1, empty: false });
+  assert.equal(check('Your account is blocked, unlock it at example.org').level, 2);
 });
 
 test('invisible characters do not hide a phrase', () => {

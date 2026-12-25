@@ -28,7 +28,7 @@ export const app: App = {
     },
   },
   family: {
-    names: 'Ailende kimler var?', namesHint: 'İki ile sekiz kişi. Sadece harf, onlara nasıl sesleniyorsan öyle.', name: '{n}. isim', examples: ['Anne', 'Baba', 'Babaanne', 'Ben'], add: 'Kişi ekle', remove: 'Çıkar: {name}', me: 'Sen hangisisin?', create: 'Kodu oluştur', needTwo: 'En az iki isim yaz.',
+    own: 'Evde sana ne diyorlar?', ownHint: 'Anne, dede, Deniz: onların göreceği isim.', names: 'Ailende başka kim var?', namesHint: 'Bir ile yedi kişi. Sadece harf, onlara nasıl sesleniyorsan öyle.', name: '{n}. isim', examples: ['Anne', 'Baba', 'Babaanne'], add: 'Kişi ekle', remove: 'Çıkar: {name}', me: 'Sen hangisisin?', create: 'Kodu oluştur', needTwo: 'Kendi adını ve en az bir isim daha yaz.',
     invite: 'Şimdi bunu onların telefonuyla okut', inviteHint: 'Bunu aynı odadayken yapın. Telefonları şu altı kelimeyi soracak:', inviteWarn: 'Bu resmi ve altı kelimeyi aynı sohbette gönderme.', link: 'Davet bağlantısını kopyala', ready: 'Tamam, herkes katıldı',
     joinTitle: 'Ailene katıl', joinHint: 'Diğer telefondaki altı kelimeyi yaz.', joinWord: '{n}. kelime', joinButton: 'Katıl', joinWait: 'Açılıyor', joinBad: 'Bu kelimeler daveti açmıyor. Kontrol edip tekrar dene.', joinPaste: 'Davet bağlantım var', pasteHint: 'Bağlantıyı buraya yapıştır', pasteBad: 'Bu bir davet bağlantısı değil.',
     mine: 'Senin kelimelerin', mineHint: 'Sadece ailen sorduğunda söyle. Asla önce sen söyleme.', theirs: 'Seni kim arıyor?', theirsHint: 'Sor: "Senin kelimelerin ne?" Şunları söylemeli:', before: 'Az önceki:', left: 'Yeni kelimeler: {time}', wrong: 'Kelimeler yanlış mı ya da hiç yok mu? Kapat ve bildiğin numarayı ara.',
@@ -48,7 +48,7 @@ export const app: App = {
       secret: ['Bir sırrını istiyor', 'Kodları, şifreleri ve kart bilgilerini mesajla ya da telefonla kimseye vermen gerekmez.'], silence: ['"Kimseye söyleme"', 'Sır, kimse seni durdurmasın diye var. Hemen birine anlat.'], safe: ['"Güvenli hesap"', 'Böyle bir şey yok. Para dolandırıcıya gider.'],
       remote: ['Ekranını istiyor', 'Bu tür programlar bütün cihazını teslim eder.'], giftcard: ['Hediye kartı ya da kripto', 'Dolandırıcılar bunları sever, çünkü o para geri alınamaz.'], newnumber: ['Yeni numara', 'Yenisine inanmadan önce eskisini ara.'], newdetails: ['Yeni banka bilgileri', 'Sende zaten olan bir numaradan arayıp doğrula.'],
       payfirst: ['Önce sen ödemelisin', 'Vaat edilen şeyden önce masraf, kapora ya da borç isteniyor.'], profit: ['Garantili kazanç', 'Kimse kazancı garanti edemez.'], prize: ['Durduk yere hediye', 'Katılmadığın bir şeyi kazanamazsın.'], threat: ['Tehdit', 'Bir şey bloke, iptal ya da ödenmemiş. Korku, kontrol etmeyesin diye var.'],
-      rush: ['Acele', 'Süre, kimseye sormana vakit bırakmıyor.'], nocall: ['"Beni arama"', 'Onları ele verecek kontrolden kaçıyorlar.'], cheapaddress: ['Kullan at adres', 'Böyle biten adresler ucuzdur ve dolandırıcılar onları çok kullanır.'],
+      rush: ['Acele', 'Süre, kimseye sormana vakit bırakmıyor.'], nocall: ['"Beni arama"', 'Onları ele verecek kontrolden kaçıyorlar.'], cheapaddress: ['Kullan at adres', 'Böyle biten adresler ucuzdur ve dolandırıcılar onları çok kullanır.'], link: ['Bağlantı', 'Buradan açma. Uygulamayı aç ya da adresi kendin yaz.'],
     },
   },
   help: { country: 'Neredesin?', other: 'Başka bir ülke', call: 'Ara', open: 'Siteyi aç', checked: '{date} tarihinde kontrol edildi.' },

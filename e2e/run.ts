@@ -104,7 +104,7 @@ const suites: Record<string, () => Promise<void>> = {
     }));
   },
 
-  async 'all sixty scenes on the smallest phone'() {
+  async 'all hundred scenes on the smallest phone'() {
     const kinds = [...new Set(SCENES.map((s) => s.kind))];
     // Each language takes a turn at both answers, a third of the kinds at a time.
     await Promise.all(LANGS.flatMap((lang, n) => [0, 1].map(async (half) => {
@@ -133,6 +133,9 @@ const suites: Record<string, () => Promise<void>> = {
     const start = new Date('2027-03-01T10:00:10Z');
     for (const x of [a, b]) await x.context.clock.install({ time: start });
     await a.page.goto(`${base}ru/family/`);
+    await a.page.locator('.family-new button.next').click();
+    assert.notEqual(await a.page.locator('.family-new .status').first().innerText(), '', 'a family needs your own name');
+    await a.page.locator('#own').fill('Саша');
     await a.page.locator('.names input').nth(2).fill('Әже <b>1');
     await a.page.locator('.family-new button.next').click();
     await a.page.locator('.qr').waitFor();
@@ -153,7 +156,7 @@ const suites: Record<string, () => Promise<void>> = {
     for (const [i, w] of words.entries()) await inputs.nth(i).fill(` ${w.toUpperCase().replace('Ё', 'Е')} `);
     await b.page.locator('.family-join button').click();
     await b.page.locator('.family-who .people button', { hasText: 'Мама' }).click();
-    assert.deepEqual(await a.page.evaluate(() => (JSON.parse(localStorage.getItem('nice-try-family')!) as { m: string[] }).m), ['Мама', 'Папа', 'Әже b', 'Я'], 'names hold letters only');
+    assert.deepEqual(await a.page.evaluate(() => (JSON.parse(localStorage.getItem('nice-try-family')!) as { m: string[] }).m), ['Саша', 'Мама', 'Папа', 'Әже b'], 'names hold letters only');
 
     await a.page.locator('.family-invite .next').click();
     const mine = async (): Promise<string> => b.page.locator('.mine .words').innerText();

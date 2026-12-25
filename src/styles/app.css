@@ -96,13 +96,11 @@ body[data-page='check'] #app { display: grid; gap: 36px clamp(32px, 5vw, 80px); 
 .family-new form { display: grid; gap: 16px; justify-items: start; }
 .family-new h2, .family-invite h2, .family-join h2, .family-who h2, .family-live h2 { font-size: clamp(1.75rem, 1.3rem + 2vw, 3rem); }
 .names { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; width: 100%; }
+.own { width: min(100%, 420px); }
+.family-new h2 label { font-weight: inherit; }
 .name-row { display: flex; align-items: center; gap: 4px; }
-.who-am-i { display: flex; flex-wrap: wrap; gap: 10px; }
-.who-am-i label { position: relative; cursor: pointer; }
-.who-am-i input { position: absolute; opacity: 0; inset: 0; }
-.who-am-i span, .people button { display: block; background: var(--white); color: var(--ink); border-radius: 18px; padding: 15px 24px; font-weight: 700; min-height: 56px; transition: transform 0.14s var(--out); }
-.who-am-i input:checked + span, .people button[aria-pressed='true'] { background: var(--ink); color: var(--white); }
-.who-am-i input:focus-visible + span { outline: 4px solid var(--ink); outline-offset: 4px; }
+.people button { display: block; background: var(--white); color: var(--ink); border-radius: 18px; padding: 15px 24px; font-weight: 700; min-height: 56px; transition: transform 0.14s var(--out); }
+.people button[aria-pressed='true'] { background: var(--ink); color: var(--white); }
 .people { display: flex; flex-wrap: wrap; gap: 10px; }
 .people button { font-size: var(--lead); padding: 18px 30px; }
 .people button:active { transform: scale(0.96); }

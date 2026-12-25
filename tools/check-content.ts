@@ -24,7 +24,7 @@ export function contentProblems(): string[] {
       if (!t.from.length || !t.rule || !t.lines.length) out.push(`${lang}/${id}: something is empty`);
       for (const k of ['context', 'addr', 'subject', 'button'] as const) if (!!t[k] !== !!e[k]) out.push(`${lang}/${id}: "${k}" differs from English`);
       const text = [t.from, t.addr ?? [], t.button ?? [], ...t.lines.map((l) => l.spans)].map(plain).concat(t.subject ?? '', t.context ?? '', t.rule, t.tells).join('\n');
-      for (const m of text.matchAll(/(?:[a-z0-9_-]+\.)+([a-z]{2,})/gi)) if (m[1] !== 'example' && !/^(green\.cafe|laura\.stein|j\.whitfield)/.test(m[0])) out.push(`${lang}/${id}: real-looking address ${m[0]}`);
+      for (const m of text.matchAll(/(?:[a-z0-9_-]+\.)+([a-z]{2,})/gi)) if (m[1] !== 'example' && !/^(green\.cafe|laura\.stein|j\.whitfield|nina\.hall)/.test(m[0])) out.push(`${lang}/${id}: real-looking address ${m[0]}`);
       if (/[{}]/.test(text)) out.push(`${lang}/${id}: stray bracket`);
     }
   }

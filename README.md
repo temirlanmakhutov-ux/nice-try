@@ -7,7 +7,7 @@ Free, no account, works offline, in English, Русский, Español, Türkçe 
 ## What is inside
 
 - **Today's five.** The same five for everyone in the world, worked out on the device from the date.
-- **Practice.** Sixty scenes, fifteen kinds of scam, with real messages mixed in. Trusting nobody is not the goal.
+- **Practice.** A hundred scenes, fifteen kinds of scam, with real messages mixed in. Trusting nobody is not the goal.
 - **Family code.** Two secret words that change every two minutes, against cloned voices. One QR code, read in the same room, and it works without the internet.
 - **Message check.** Paste a message and see the warning signs, on your own device.
 - **Already paid?** What to do in the first hour, with official contacts for eleven countries.

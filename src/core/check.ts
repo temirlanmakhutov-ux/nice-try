@@ -4,7 +4,7 @@
  */
 export const FLAGS = [
   'lookalike', 'hidden', 'short', 'secret', 'silence', 'safe', 'remote', 'giftcard',
-  'newnumber', 'newdetails', 'payfirst', 'profit', 'prize', 'threat', 'rush', 'nocall', 'cheapaddress',
+  'newnumber', 'newdetails', 'payfirst', 'profit', 'prize', 'threat', 'rush', 'nocall', 'cheapaddress', 'link',
 ] as const;
 export type Flag = (typeof FLAGS)[number];
 export interface Found { flag: Flag; quote: string }
@@ -21,15 +21,17 @@ const any = (...parts: string[]): RegExp =>
 
 const PATTERNS: readonly [Flag, RegExp][] = [
   ['secret', any(
+    `(?:sign|log) in with[^.!?\\n]{0,40}password`, `card number`, `(?:entra|accede) con[^.!?\\n]{0,40}contrase[nñ]a`, `l[eé][ae]me[^.!?\\n]{0,30}c[oó]digo`, `kart numara${W}`, `картас?ы?ң?ы?з?д?ы?ң? нөмір${W}`,
     `(?:send|tell|read|share|forward|give|enter|confirm|text)[^.!?\\n]{0,40}(?:codes?|pin|password|digits|cvv|cvc)(?![\\p{L}])`,
     `(?:enter|type|confirm|send)[^.!?\\n]{0,40}(?:secret|recovery|seed) (?:words?|phrase)`, `(?:enter|confirm)[^.!?\\n]{0,20}(?:your )?card(?: details| number)?(?![\\p{L}])`,
     `ask for (?:your )?[^.!?\\n]{0,30}code`, `codes?[^.!?\\n]{0,40}(?:send|read|tell|forward|share) (?:it|them|me)`,
     `(?:назов|продикт|сообщ|скаж|пришл|перешл|отправ|введ|подтверд)${W}[^.!?\\n]{0,40}(?:код|парол|пин|цифр|cvv|секретн|карт)${W}`, `(?:номер|данные) карты`, `попрос${W}[^.!?\\n]{0,30}код`, `код${W}[^.!?\\n]{0,30}(?:пришл|перешл|отправ|назов|продикт|скаж)${W}`,
     `(?:env[ií]|dime|dec[ií]r?me|dinos|l[eé]eme|comparte|reenv[ií]|introduc|ingres|confirm|escrib)${W}[^.!?\\n]{0,40}(?:c[oó]digo|contrase[nñ]a|pin|cvv|d[ií]gitos|tarjeta|palabras secretas)${W}`, `pedir[aá][^.!?\\n]{0,30}c[oó]digo`, `c[oó]digo[^.!?\\n]{0,30}(?:env[ií]|mand|dime|reenv)${W}`,
     `(?:kod|şifre|parola|haneli|gizli kelime|kart bilgi|kartınız)${W}[^.!?\\n]{0,40}(?:söyle(?!me)|gönder(?!me)|paylaş(?!ma)|gir|oku|ilet|onayla|doğrula|yaz|isteyecek|istiyor|ister)(?!me|ma)${W}`,
-    `(?:код|құпиясөз|құпия сөз|пин|картаңыз|карта)${W}[^.!?\\n]{0,40}(?:айт(?!па)|жібер(?!ме)|жаз(?!ба)|енгіз|оқы|раста|сұрайды|сұрап)${W}`,
+    `(?:код|құпиясөз|құпия сөз|пин|картаңыз|карта)${W}[^.!?\\n]{0,40}(?<![\\p{L}])(?:айт(?!па)|жібер(?!ме)|жаз(?!ба)|енгіз|оқы|раста|сұрайды|сұрап)${W}`,
   )],
   ['silence', any(
+    `не (?:говори|рассказывай)${W} (?:об этом )?(?:коллег|друзь|им|жен|муж|детям|сем)${W}`, `пусть будет сюрприз`, `(?:arkadaşlarına|onlara|ailene|eşine) (?:söyle|anlat)me${W}`, `(?:әріптестеріңізге|оларға|достарыңызға|отбасыңызға) айтпа${W}`, `это конфиденциально`, `(?:it's|this is) confidential`, `es confidencial`,
     `(?:don'?t|do not|never|must not) (?:tell|discuss|hang up)`, `(?:stays?|keep (?:it|this)) between us`, `without telling`, `stay on the line`,
     `никому не (?:говор|рассказ|сообщ)${W}`, `не (?:говори|рассказывай|клад|вешай)${W}[^.!?\\n]{0,20}(?:пап|мам|никому|трубк|родн|банк)${W}`, `(?:останется|только) между нами`, `оставайтесь на линии`, `нельзя (?:никому )?(?:говорить|рассказывать)`,
     `no (?:se )?(?:lo |le )?(?:digas?|cuentes?|cuelgue|cuelgues|hable|comente)${W}`, `(?:queda|quede) entre nosotros`, `no puede (?:contar|hablar)`, `(?:siga|quédese|manténgase) en (?:la )?línea`,
@@ -41,6 +43,7 @@ const PATTERNS: readonly [Flag, RegExp][] = [
     `безопасн${W} сч[её]т`, `(?:резервн|страхов|защищ[её]нн)${W} сч[её]т`, `cuenta segura`, `güvenli hesa${W}`, `қауіпсіз (?:шот|есепшот)${W}`,
   )],
   ['remote', any(
+    `install (?:the |a )?new version`, `установи${W} нов${W} верси${W}`, `instal${W} (?:aquí )?la nueva versión`, `yeni sürüm${W}[^.!?\\n]{0,25}(?:yükle|kur)${W}`, `жаңа нұсқа${W}[^.!?\\n]{0,25}(?:орнат|жүкте)${W}`,
     `anydesk`, `teamviewer`, `rustdesk`, `quicksupport`, `see your screen`, `install (?:a |this |our )?(?:small )?(?:app|program)`,
     `(?:установ|скача)${W}[^.!?\\n]{0,25}(?:программ|приложен)${W}`, `(?:увижу|видеть|виден) ваш экран`, `instal${W}[^.!?\\n]{0,25}(?:programa|aplicaci[oó]n)`, `ver su pantalla`,
     `(?:program|uygulama)${W}[^.!?\\n]{0,20}(?:kur|yükle)${W}`, `ekranınızı gör${W}`, `(?:бағдарлама|қосымша)${W}[^.!?\\n]{0,20}(?:орнат|жүкте)${W}`, `экраныңызды көр${W}`,
@@ -59,6 +62,11 @@ const PATTERNS: readonly [Flag, RegExp][] = [
     `nuev[oa]s datos bancarios`, `cuenta bancaria ha cambiado`, `yeni (?:banka|hesap) bilgi${W}`, `banka hesabımız değişti`, `жаңа деректеме${W}`, `шотымыз өзгерді`,
   )],
   ['payfirst', any(
+    `transfers? only`, `(?:you|please) (?:transfer|pay|send)[^.!?\\n]{0,12} first`, `(?:pay|paying)[^.!?\\n]{0,30}(?:shipping|transport|insurance|uniform|medicine)`, `\\$ ?\\d+ (?:fee|deposit)`, `by mistake i[^.!?\\n]{0,12}(?:sent|transferred)`, `send (?:me )?back`, `transfer \\$? ?\\d`,
+    `только перевод${W}`, `сначала (?:перев|плат|вы)${W}`, `(?:оплат|оплач)${W}[^.!?\\n]{0,40}(?:перевозк|страховк|форм|лекарств)${W}`, `залог (?:\\$|\\d)`, `(?:случайно|по ошибке) перев${W}`, `верните мне`, `перевед${W} \\$? ?\\d`,
+    `solo transferencia`, `primero (?:transfier|pag|env[ií])${W}`, `pag${W}[^.!?\\n]{0,30}(?:transporte|seguro|uniforme|medicina)`, `por error transfer${W}`, `(?:me puedes|puede) devolver`, `transfier${W} \\$? ?\\d`,
+    `sadece havale`, `önce sen (?:gönder|öde)${W}`, `(?:nakliye|sigorta|üniforma)${W}[^.!?\\n]{0,30}öde${W}`, `yanlışlıkla[^.!?\\n]{0,40}(?:havale|gönder)${W}`, `geri gönder${W}`, `\\d TL gönder${W}`,
+    `тек аударым`, `алдымен сіз (?:аудар|төле)${W}`, `(?:тасымал|сақтандыру|киім)${W}[^.!?\\n]{0,30}төле${W}`, `қателесіп[^.!?\\n]{0,40}аудар${W}`, `қайтарып жібер${W}`, `теңге (?:аудар|кепіл)${W}`,
     `(?:pay|send|transfer)[^.!?\\n]{0,40}(?:fee|deposit|delivery|duty|visa|\\$ ?\\d|card)`, `(?:processing|redelivery|customs) (?:fee|duty)`, `lend me`, `could you pay`, `send me \\$?\\d`, `to this card`,
     `(?:оплат|перевед|переведи|скин|внес)${W}[^.!?\\n]{0,40}(?:пошлин|доставк|депозит|залог|комисси|сбор|карт|предоплат|виз|тысяч|задаток)${W}`, `(?:одолж|займ)${W}`, `на эту карту`, `предоплат${W}`, `небольш${W} (?:депозит|взнос)`,
     `(?:pag|env[ií]|transfer|deposit)${W}[^.!?\\n]{0,40}(?:tasa|dep[oó]sito|env[ií]o|entrega|arancel|comisi[oó]n|visado|visa|tarjeta|fianza|tramitaci[oó]n)`, `(?:me )?prest(?:as|ar|arme)`, `a esta tarjeta`,
@@ -66,6 +74,7 @@ const PATTERNS: readonly [Flag, RegExp][] = [
     `(?:ақы|алым|кепіл|депозит|жеткізу|баж|виза|алдын ала төлем)${W}[^.!?\\n]{0,40}(?:төле|аудар|жібер|сал)${W}`, `қарыз${W} (?:бер|тұр)${W}`, `(?:осы|мына) картаға`,
   )],
   ['profit', any(
+    `(?:ten|five|three)fold`, `в (?:десять|пять|три) раз`, `(?:diez|cinco|tres) veces`, `(?:on|beş|üç) katına`, `(?:он|бес|үш) есе`,
     `guaranteed`, `(?:earn|make) \\$?\\d`, `passive income`, `doubled?(?![\\p{L}])`, `\\+?\\d{2,3} ?% (?:a|per|this) (?:day|week|month)`, `turned? into`,
     `гарантирован${W}`, `заработ${W}[^.!?\\n]{0,20}\\d`, `пассивн${W} доход`, `удво${W}`, `garantizad${W}`, `gana(?:r)?[^.!?\\n]{0,20}\\d`, `ingresos pasivos`, `se duplica`, `garantili`, `(?:günde|ayda|haftada)[^.!?\\n]{0,45}(?:kazan|gelir)${W}`, `iki kat${W}`,
     `кепілд${W}`, `(?:күніне|айына)[^.!?\\n]{0,45}табы${W}`, `екі еселен${W}`,
@@ -83,6 +92,8 @@ const PATTERNS: readonly [Flag, RegExp][] = [
     `(?:бұғатта|жойылады|тоқтатылады|өшіріледі|ажыратылады)`, `қылмыстық іс${W}`, `төленбеген`, `күмәнді (?:төлем|әрекет|операция)${W}`,
   )],
   ['rush', any(
+    `only \\d+ [\\p{L}]+ left`, `(?:only )?until (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)`, `(?:decide|closes?) (?:today|tonight)`, `in the next \\d+ minutes`,
+    `сегодня ночью`, `в ближайшие \\d+ минут`, `(?:только )?до (?:понедельника|вторника|среды|четверга|пятницы)`, `(?:solo )?hasta el (?:lunes|martes|miércoles|jueves|viernes)`, `decide hoy`, `(?:sadece )?(?:cuma|pazartesi|perşembe)${W} kadar`, `bugün karar ver${W}`, `(?:тек )?жұмаға дейін`, `бүгін (?:түнде|шеш)${W}`,
     `(?:within|in) (?:\\d+|an?|one|two|ten|thirty) (?:minutes?|hours?|days?)`, `(?:only )?until \\d`, `(?:final|last) (?:notice|chance)`, `urgent${W}`, `immediately`, `right now`, `quickly`, `tonight`, `(?:only )?\\d+ (?:places|spots) left`, `before \\d{1,2}[:.]\\d\\d`, `by \\d{1,2}[:.]\\d\\d`, `today or`,
     `срочно`, `немедленно`, `в течение (?:\\d+|часа|суток|дня)`, `(?:только )?(?:сегодня )?до \\d{1,2}[:.]\\d\\d`, `последн${W} (?:шанс|уведомлен|предупрежден)${W}`, `прямо сейчас`, `быстрее`, `осталось (?:всего )?\\d+`, `за \\d+ час${W}`, `через \\d+ (?:минут|час)${W}`,
     `urgente`, `inmediatamente`, `(?:en|dentro de|antes de) (?:las )?(?:\\d+|una|un|24) ?(?:minutos?|horas?|d[ií]as?|h)`, `hasta las \\d`, `antes de las \\d`, `[uú]ltim${W} (?:aviso|oportunidad)`, `ahora mismo`, `quedan (?:solo )?\\d+`, `rápido`, `esta noche`,
@@ -150,9 +161,9 @@ function addressFlags(text: string): Found[] {
       return named && !BRANDS[b]!.some((rule) => owns(host, rule));
     });
     if (brand) { out.push({ flag: 'lookalike', quote: shown }); continue; }
-    if (!mail && CHEAP.test(host)) out.push({ flag: 'cheapaddress', quote: shown });
+    if (!mail) out.push({ flag: CHEAP.test(host) ? 'cheapaddress' : 'link', quote: shown });
   }
-  return out;
+  return out.length > 1 ? out.filter((f) => f.flag !== 'link') : out;
 }
 
 export function check(raw: string): Report {
