@@ -155,6 +155,7 @@ export const app = {
     bad: { one: '{n} code could not be read', other: '{n} codes could not be read' } as Partial<Record<Intl.LDMLPluralRule, string>>,
     none: 'Paste at least one result code.',
     save: 'Download as a table',
+    nameTip: 'A name before the code is optional: Anna NT-…', record: 'Training record', person: 'Participant', right: 'Right answers', print: 'Print or save as PDF', nobody: 'Participant {n}',
     wrongDrill: 'These codes come from different drills. Check one drill at a time.',
   },
   framed: 'Nice Try does not run inside other sites. Open it directly.',

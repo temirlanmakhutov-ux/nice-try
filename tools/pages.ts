@@ -119,7 +119,7 @@ const safe = ({ site: { safe: m }, repo, csp }: Ctx): string => `<section class=
 
 const teams = ({ site: { teams: m }, repo, site, contact }: Ctx): string => `<section class="intro"><h1>${esc(m.h1)}</h1><p class="lead">${esc(m.p)}</p></section>
 <div id="app" class="team-tools"><section><h2>${esc(m.make)}</h2><div id="make">${noscript(site)}</div></section><section><h2>${esc(m.read)}</h2><div id="read"></div></section></div>
-<section class="pilot"><h2>${esc(m.pilot[0]!)}</h2><p class="lead">${esc(m.pilot[1]!)}</p><p><a class="button" href="${contact ? `mailto:${contact}?subject=Nice%20Try` : `${repo}/issues/new?title=Pilot`}" rel="noopener noreferrer">${esc(m.pilot[2]!)}</a></p></section>`;
+${m.law ? `<section class="law"><p class="lead">${esc(m.law)}</p><p><a href="https://adilet.zan.kz/rus/docs/K1500000414" rel="noopener noreferrer" target="_blank">adilet.zan.kz</a></p></section>\n` : ''}<section class="pilot"><h2>${esc(m.pilot[0]!)}</h2><p class="lead">${esc(m.pilot[1]!)}</p><p><a class="button" href="${contact ? `mailto:${contact}?subject=Nice%20Try` : `${repo}/issues/new?title=Pilot`}" rel="noopener noreferrer">${esc(m.pilot[2]!)}</a></p></section>`;
 
 function home(c: Ctx, to: To): string {
   const t = c.site.home;

@@ -68,6 +68,10 @@ export function decodeResult(code: string): Result | undefined {
   };
 }
 
+/** What stands next to the code: an optional name, typed by the organiser and kept on their device. */
+export const nameBeside = (line: string): string =>
+  line.replace(/NT-[\w-]{14}/, '').normalize('NFC').replace(/[^\p{L}\p{M}\p{N} .'-]/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
+
 export interface TeamReport {
   people: number; average: number; fooledShare: number;
   levers: { lever: Lever; share: number }[];

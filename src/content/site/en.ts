@@ -89,7 +89,7 @@ export const site = {
     ],
     report: 'Found a weakness? Tell us before you tell the world:', reportLink: 'how to report it',
   },
-  teams: { title: 'Scam training for teams | Nice Try', desc: 'A ten-message drill for your staff in one minute: no installation, no accounts, no personal data. See which tricks work on your team.', h1: 'Find out who would click.', p: 'Ten messages, five minutes, no installation. You see which tricks work on your team, without names and without a server.', make: 'Run a drill', read: 'Read the results', pilot: ['For banks, operators and large companies', 'Your brand, your languages, your own scenes, taken from the scams your customers really receive. Write to us to start a pilot.', 'Contact us'] },
+  teams: { title: 'Scam training for teams | Nice Try', desc: 'A ten-message drill for your staff in one minute: no installation, no accounts, no personal data. See which tricks work on your team.', h1: 'Find out who would click.', p: 'Ten messages, five minutes, no installation. You see which tricks work on your team, without names and without a server.', law: '', make: 'Run a drill', read: 'Read the results', pilot: ['For banks, operators and large companies', 'Your brand, your languages, your own scenes, taken from the scams your customers really receive. Write to us to start a pilot.', 'Contact us'] },
   footer: { made: 'Every company and person in the game is made up. Addresses end in .example, because such addresses can never exist.', pictures: 'Pictures: public domain, Wikimedia Commons and the Library of Congress.', source: 'Source code', top: 'Back to the top' },
 };
 export type Site = typeof site;

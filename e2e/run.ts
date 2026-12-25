@@ -225,13 +225,15 @@ const suites: Record<string, () => Promise<void>> = {
       await p.done();
       return code;
     }));
-    await boss.page.locator('#codes').fill([...codes, 'NT-AAAAAAAAAAAAAA', '<b>x</b>'].join('\n'));
+    await boss.page.locator('#codes').fill([`=Ayşe <i>Yılmaz</i>; ${codes[0]}`, ...codes.slice(1), 'NT-AAAAAAAAAAAAAA', '<b>x</b>'].join('\n'));
     await boss.page.locator('#read button[type=submit]').click();
     assert.deepEqual(await boss.page.locator('.figures dd').allInnerTexts(), ['3', '5,3/10', '%67']);
     assert.match(await boss.page.locator('.team-report').innerText(), /2 kod okunamadı/);
-    assert.equal(await boss.page.locator('.team-report b').count(), 0);
-    const [file] = await Promise.all([boss.page.waitForEvent('download'), boss.page.locator('.team-report .next').click()]);
+    assert.equal(await boss.page.locator('.team-report b, .team-report i').count(), 0);
+    assert.deepEqual((await boss.page.locator('.record tbody tr').allInnerTexts()).map((x) => x.replace(/\s+/g, ' ')), ['Ayşe i Yılmaz i 10/10', 'Katılımcı 2 6/10', 'Katılımcı 3 0/10']);
+    const [file] = await Promise.all([boss.page.waitForEvent('download'), boss.page.locator('.team-report .save').click()]);
     assert.equal(file.suggestedFilename(), 'nice-try-team.csv');
+    assert.match(fs.readFileSync((await file.path())!, 'utf8'), /\nAyşe i Yılmaz i;10;/);
     await boss.done();
   },
 

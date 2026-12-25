@@ -55,7 +55,7 @@ export const app: App = {
   teams: {
     name: 'Şirket ya da ekip', nameHint: 'Sadece harf.', make: 'Tatbikat bağlantısı oluştur', ready: 'Bu bağlantıyı ekibine gönder', copy: 'Bağlantıyı kopyala', drill: '{name} tatbikatı', drillHint: 'On mesaj. Sonuç kodunu kendin göndermedikçe cevaplarını kimse görmez.', start: 'Başla',
     codeTitle: 'Sonuç kodun', codeHint: 'Seni davet eden kişiye gönder. İçinde yalnızca hangi cevapların doğru olduğu var.', copyCode: 'Kodu kopyala', paste: 'Sonuç kodları, her satıra bir tane', pastePlaceholder: 'Ekibinin gönderdiği kodları yapıştır', show: 'Sonuçları göster', people: 'Kişi', average: 'Ortalama', fooledShare: 'En az bir kez kandı',
-    byLever: 'Ekibinde işe yarayanlar', hardest: 'En zor mesajlar', fooled: '%{n} kandı', bad: { one: '{n} kod okunamadı', other: '{n} kod okunamadı' }, none: 'En az bir sonuç kodu yapıştır.', save: 'Tablo olarak indir', wrongDrill: 'Bu kodlar farklı tatbikatlardan. Her seferinde bir tatbikata bak.',
+    byLever: 'Ekibinde işe yarayanlar', hardest: 'En zor mesajlar', fooled: '%{n} kandı', bad: { one: '{n} kod okunamadı', other: '{n} kod okunamadı' }, none: 'En az bir sonuç kodu yapıştır.', save: 'Tablo olarak indir', nameTip: 'Kodun önüne isim yazabilirsin: Ayşe NT-…', record: 'Eğitim tutanağı', person: 'Katılımcı', right: 'Doğru cevap', print: 'Yazdır ya da PDF olarak kaydet', nobody: 'Katılımcı {n}', wrongDrill: 'Bu kodlar farklı tatbikatlardan. Her seferinde bir tatbikata bak.',
   },
   framed: 'Nice Try başka sitelerin içinde çalışmaz. Doğrudan aç.',
 };
