@@ -1,0 +1,73 @@
+import type { SceneMeta } from '../core/types.ts';
+
+/**
+ * The order of this list is part of the daily schedule: add new scenes at the end only.
+ * The words live in scenes/<language>.txt.
+ */
+const s = (id: string, channel: SceneMeta['channel'], kind: SceneMeta['kind'], level: 1 | 2 | 3, ...levers: SceneMeta['levers'][number][]): SceneMeta =>
+  ({ id, channel, kind, level, levers, scam: true });
+const r = (id: string, channel: SceneMeta['channel'], kind: SceneMeta['kind'], level: 1 | 2 | 3): SceneMeta =>
+  ({ id, channel, kind, level, levers: [], scam: false });
+
+export const SCENES: readonly SceneMeta[] = [
+  s('new-number', 'chat', 'family', 1, 'heart', 'rush'),
+  s('parcel-fee', 'sms', 'parcel', 1, 'rush'),
+  s('bank-block', 'sms', 'bank', 1, 'fear', 'rush'),
+  s('safe-account', 'call', 'bank', 2, 'fear', 'rank'),
+  s('read-the-code', 'call', 'bank', 1, 'rank', 'rush'),
+  s('voice-clone', 'call', 'family', 2, 'heart', 'fear'),
+  s('friend-loan', 'chat', 'family', 2, 'heart', 'rush'),
+  s('vote-please', 'chat', 'phone', 2, 'heart'),
+  s('customs', 'email', 'parcel', 2, 'fear', 'rush'),
+  s('police-call', 'call', 'state', 2, 'rank', 'fear'),
+  s('city-fine', 'sms', 'state', 1, 'rush', 'fear'),
+  s('tax-refund', 'email', 'state', 2, 'greed', 'rank'),
+  s('job-likes', 'chat', 'work', 1, 'greed'),
+  s('boss-cards', 'email', 'work', 1, 'rank', 'rush'),
+  s('new-invoice', 'email', 'work', 3, 'rank'),
+  s('wrong-number', 'chat', 'romance', 2, 'heart', 'greed'),
+  s('famous-face', 'social', 'invest', 1, 'greed', 'rank'),
+  s('vip-club', 'chat', 'invest', 1, 'greed', 'rush'),
+  s('wallet-words', 'web', 'invest', 2, 'fear', 'rush'),
+  s('buyer-link', 'chat', 'market', 2, 'greed'),
+  s('hold-deposit', 'chat', 'market', 1, 'greed', 'rush'),
+  s('flat-abroad', 'email', 'home', 2, 'greed'),
+  s('virus-window', 'web', 'tech', 1, 'fear', 'rush'),
+  s('screen-help', 'call', 'tech', 2, 'rank', 'fear'),
+  s('mailbox-full', 'email', 'tech', 1, 'fear', 'rush'),
+  s('code-by-mistake', 'chat', 'phone', 2, 'heart'),
+  s('sim-expires', 'call', 'phone', 1, 'rank', 'rush'),
+  s('free-phone', 'email', 'prize', 1, 'greed'),
+  s('cafe-winner', 'social', 'prize', 2, 'greed', 'rush'),
+  s('urgent-surgery', 'social', 'charity', 2, 'heart', 'rush'),
+  s('parking-sticker', 'poster', 'travel', 2, 'rank'),
+  s('two-months-love', 'chat', 'romance', 2, 'heart'),
+  s('money-found', 'email', 'state', 3, 'greed', 'rank'),
+  s('hotel-check', 'chat', 'travel', 3, 'fear', 'rush'),
+  s('power-cut', 'sms', 'home', 2, 'fear', 'rush'),
+  s('teacher-card', 'chat', 'school', 3, 'heart', 'rush'),
+  r('bank-notice', 'sms', 'bank', 1),
+  r('own-code', 'sms', 'bank', 2),
+  r('uninvited-code', 'sms', 'phone', 3),
+  r('parcel-today', 'sms', 'parcel', 1),
+  r('lamp-receipt', 'email', 'market', 2),
+  r('clinic-call', 'call', 'home', 2),
+  r('bank-hangs-up', 'call', 'bank', 3),
+  r('bread', 'chat', 'family', 1),
+  r('it-monday', 'email', 'work', 2),
+  r('march-report', 'email', 'work', 2),
+  r('parking-ends', 'sms', 'travel', 2),
+  r('price-change', 'email', 'tech', 2),
+  r('new-laptop', 'email', 'tech', 3),
+  r('bike-buyer', 'chat', 'market', 2),
+  r('courier-door', 'call', 'parcel', 2),
+  r('tax-letter', 'email', 'state', 3),
+  r('museum-guide', 'poster', 'travel', 2),
+  r('concert-seats', 'email', 'market', 2),
+  r('data-left', 'sms', 'phone', 1),
+  r('school-call', 'call', 'school', 3),
+  r('museum-trip', 'chat', 'school', 1),
+  r('forgot-password', 'email', 'tech', 3),
+  r('library-book', 'sms', 'home', 1),
+  r('water-off', 'chat', 'home', 1),
+];

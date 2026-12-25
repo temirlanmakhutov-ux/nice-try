@@ -1,0 +1,597 @@
+# Todas las empresas y personas son inventadas. Las direcciones terminan en .example: esas direcciones no pueden existir.
+
+@new-number
+f Número desconocido
+a No está en tus contactos
+> Hola mamá, {1:se me cayó el móvil al agua. Este es mi número nuevo}, guárdalo
+> Aquí todavía no me abre el banco. {2:¿Me puedes pagar una factura hoy? Son $620.} Te lo devuelvo el lunes
+1 Un móvil roto y un número nuevo: el comienzo más viejo que existe.
+2 Es el primer mensaje y ya habla de dinero.
+w Llama al número de siempre. Si contesta tu hijo, has pillado a un estafador.
+
+@parcel-fee
+c Estás esperando un paquete.
+f Heron Post
+> Tu paquete está retenido. Paga {1:$1,45 por la nueva entrega} {2:hoy} o será devuelto: {3:heronpost.example.fee-desk.example}
+1 La cantidad pequeña es el cebo. Lo que quieren es el número de tu tarjeta.
+2 El plazo está ahí para que no pienses.
+3 Lee la dirección desde el final. Esta es de "fee-desk", no de Heron Post.
+w No toques el enlace. Abre tú la aplicación de la empresa de envíos y mira allí.
+
+@bank-block
+f Otter Bank
+> {1:Tu tarjeta ha sido bloqueada} por un pago sospechoso. Desbloquéala en 30 minutos: {2:otterbank-unblock.example}
+1 Primero el susto y luego un enlace que promete alivio.
+2 La dirección real del banco es otterbank.example. Con una palabra de más ya es de otro.
+w Llama al número que está detrás de tu tarjeta, nunca al del mensaje.
+
+@safe-account
+f Seguridad de Otter Bank
+a Llamada entrante
+> Buenas tardes. Daniel Rey, departamento de seguridad de Otter Bank.
+> Ahora mismo alguien está pidiendo un préstamo a su nombre.
+> Para salvar su dinero, {1:tenemos que pasarlo a una cuenta segura}.
+> Y {2:no se lo cuente a nadie, ni siquiera al personal del banco}. Alguno podría estar implicado.
+> ¿Puede abrir ahora la aplicación del banco?
+1 Las cuentas seguras no existen. El dinero va directo a ellos.
+2 El secreto te aleja de quienes podrían detenerte.
+w Cuelga. Después llama al número que está detrás de tu tarjeta.
+
+@read-the-code
+f Otter Bank
+a Llamada entrante
+> Hola, le llamamos de Otter Bank. Hemos parado un pago de $480 con su tarjeta.
+> ¿No ha sido usted? Bien, entonces lo cancelo.
+> Ahora le llegará un mensaje. {1:Léame los seis números} y el dinero se queda con usted.
+> {2:Rápido, por favor, el pago está saliendo.}
+1 Ese código aprueba el pago. Un banco nunca te pide que lo digas en voz alta.
+2 La prisa es su herramienta. Un banco de verdad puede esperar.
+w Los códigos los escribes tú. No se dicen en voz alta a nadie.
+
+@voice-clone
+c La voz suena exactamente como la de tu hijo.
+f Número desconocido
+a Llamada entrante
+> ¿Mamá? Soy yo. {1:No te asustes, por favor.} He atropellado a alguien.
+> Estoy en la comisaría. Se me rompió el móvil, te llamo desde otro.
+> {2:El abogado dice que si pagamos esta noche me dejan salir.}
+> {3:No se lo digas a papá, por favor.} Prepara el dinero, alguien pasará a buscarlo.
+1 Asustarte es justo para lo que sirve esta llamada.
+2 La libertad no se compra con efectivo en la puerta de casa.
+3 Una llamada a papá acabaría con el truco. Por eso te la prohíben.
+w Unos segundos de audio bastan para copiar una voz. Pide las palabras de la familia, o cuelga y llama tú.
+
+@friend-loan
+c Llega desde la cuenta real de tu amiga.
+f Marta
+a En tus contactos
+> ¡Hola! ¿Estás ocupada?
+> Me da un poco de vergüenza... ¿me prestas $200 hasta mañana?
+> {1:Envíalos a esta tarjeta, está a nombre de Víctor B.}, la mía no funciona
+> {2:Ahora no puedo hablar, estoy en una reunión}
+1 El dinero de Marta no pinta nada en la tarjeta de un desconocido.
+2 Evitan lo único que los delataría: la voz.
+w Las cuentas se roban. Antes de enviar nada, llama a tu amiga.
+
+@vote-please
+c Llega desde la cuenta de tu prima.
+f Diana
+a En tus contactos
+> ¡Hola! Mi sobrina está en un concurso de dibujo y le faltan solo dos votos
+> ¿Votas por ella? {1:kids-art-vote.example}
+> {2:Te pedirá tu número y un código, es normal}
+1 Una página desconocida, enviada desde una cuenta que quizá ya robaron.
+2 No es normal. Con ese código entran en tu mensajería.
+w Ninguna votación necesita un código de tu teléfono. Pregúntale a tu prima de viva voz.
+
+@customs
+c No has pedido nada del extranjero.
+f Servicio de Aduanas
+a {1:clearance@customs.example.mail-hub.example}
+s Último aviso: su paquete está retenido
+> Estimado {2:cliente}:
+> Su paquete ha sido detenido en la frontera. Arancel pendiente: $38,70.
+> {3:Si no paga en 12 horas, el paquete será destruido} y recibirá una multa.
+b Pagar el arancel
+1 El verdadero dueño está al final de la dirección: "mail-hub". Eso no es la aduana.
+2 No saben tu nombre, porque escribieron a miles de personas.
+3 Doce horas y una amenaza. Las oficinas de verdad dan semanas.
+w Sin pedido no hay arancel. Bórralo.
+
+@police-call
+f Comisaría Central
+a Llamada entrante
+> Buenos días. Inspector Carrillo, comisaría central.
+> {1:Se ha abierto una causa penal y aparece su nombre.}
+> Esta llamada se graba. {2:No puede contarle el caso a nadie.}
+> {3:Siga en la línea}, le paso con el banco nacional. Van a revisar sus cuentas.
+1 Un inspector de verdad envía una citación. No empieza por una llamada.
+2 Ninguna ley te prohíbe pedir consejo a tu familia.
+3 Mientras sigues en la línea, no puedes llamar a quien te ayudaría.
+w Cuelga. Busca tú el número de la policía y pregúntales.
+
+@city-fine
+f Aparcamiento Municipal
+> Multa sin pagar n.º 7741903. {1:Pague $20 en vez de $90}, {2:solo hasta las 18:00 de hoy}: {3:cityparking.example.fine-pay.example}
+1 Un descuento por darse prisa es un truco, no un favor.
+2 Una multa real te da semanas, no horas.
+3 La dirección termina en "fine-pay". El nombre de delante no significa nada.
+w Consulta las multas en la web oficial. Escribe tú la dirección.
+
+@tax-refund
+c La dirección real de Hacienda es tax.gov.example.
+f Oficina de Impuestos
+a {1:refund@tax-office-online.example}
+s Le corresponden $386,20
+> Tras la revisión de este año, {2:le corresponde un reembolso de $386,20}.
+> Para recibirlo, {3:confirme los datos de su tarjeta} en un plazo de 3 días.
+b Solicitar el reembolso
+1 No es la dirección de Hacienda. Solo se parece.
+2 Una cifra exacta parece oficial. Cualquiera puede escribirla.
+3 Para pagarte, nadie necesita todos los datos de tu tarjeta.
+w Entra en tu cuenta de impuestos como siempre. Un reembolso real aparecerá allí.
+
+@job-likes
+f Sofía, RR. HH.
+a No está en tus contactos
+> ¡Hola! Soy Sofía, de una agencia de publicidad. {1:Gana de $80 a $150 al día, media hora con el móvil}
+> Solo hay que dar "me gusta" a vídeos. Pagamos el mismo día
+> {2:Después de las primeras tareas hay un pequeño depósito para desbloquear otras mejores}
+1 Nadie paga tanto por tocar corazones.
+2 Aquí está la trampa. Primero te pagan un poco y luego pagas tú mucho.
+w Si tienes que pagar para trabajar, no es un trabajo.
+
+@boss-cards
+f Laura Stein, directora
+a {1:laura.stein.director@quickmail.example}
+s ¿Estás en tu puesto?
+> Necesito un favor y {2:estoy en una reunión, así que no llames}.
+> Compra cinco tarjetas regalo de $100 para un cliente y {3:mándame fotos de los códigos}. Te lo devuelvo hoy.
+1 Un correo gratuito, no la dirección de tu empresa.
+2 Han cerrado la puerta a la comprobación más rápida.
+3 Los códigos de las tarjetas regalo son dinero en efectivo. Enviados, perdidos.
+w ¿Una petición rara de tu jefa? Llama o ve a verla. Una jefa de verdad te lo agradecerá.
+
+@new-invoice
+c Pagas a este proveedor todos los meses.
+f Birch & Co, contabilidad
+a accounts@{1:birch-c0.example}
+s Factura 2217 y nuestros nuevos datos bancarios
+> Hola:
+> Adjuntamos la factura de este mes. {2:Nuestra cuenta bancaria ha cambiado}, los nuevos datos están en el archivo.
+> Avísanos, por favor, cuando esté pagada.
+1 Fíjate bien: es un cero, no la letra "o".
+2 "Nuevos datos bancarios" es la frase más cara de los negocios.
+w Antes de pagar a una cuenta nueva, llama al proveedor al número que ya tienes.
+
+@wrong-number
+f Número desconocido
+a No está en tus contactos
+> Hola Ana, ¿jugamos al tenis el sábado?
+< Creo que te has equivocado de número
+> ¡Ay, perdona! {1:Pero qué respuesta tan amable. Soy Lily, ¿de dónde eres?}
+> {2:Quizá sea el destino. Trabajo en finanzas y siempre me alegra hacer amigos}
+1 Equivocarse de número era el plan. Ahora vienen semanas de charla amistosa.
+2 Las finanzas aparecen pronto. En un mes habrá "una gran inversión".
+w Sé amable con los desconocidos si quieres. Pero nunca inviertas con ellos.
+
+@famous-face
+f Noticias de Hoy
+a Publicación patrocinada
+s Un actor famoso cuenta cómo se hizo rico
+> Vídeo: {1:"Puse $250 y un mes después tenía $9.400".}
+> Los bancos quieren que se elimine este vídeo. {2:Hoy quedan solo 37 plazas.}
+b Empezar a ganar
+1 Hoy es fácil falsificar caras y voces en un vídeo.
+2 El número es inventado. La prisa también.
+w El dinero garantizado para todos no existe. Sigue bajando.
+
+@vip-club
+f Crypto Club VIP
+a Te han añadido a este grupo
+> Esta semana nuestros miembros ganaron {1:un +43 %, garantizado}
+> Víctor: acabo de retirar $12.000, ¡gracias!
+> {2:Haz tu depósito antes de las 20:00 y duplicamos la cantidad}
+1 Nadie puede garantizar beneficios. La palabra misma es la alarma.
+2 El dinero gratis con hora límite está ahí para que no pienses.
+w A todos los miembros felices del chat los escribe la misma persona.
+
+@wallet-words
+f {1:wallet-check.example}
+s Hay que verificar tu billetera
+> Hemos visto actividad inusual. {2:Escribe tus 12 palabras secretas} para no perder el acceso a tus monedas.
+b Verificar ahora, quedan 09:58
+1 Esta no es la página de tu billetera. Se abrió desde un anuncio.
+2 Esas palabras son la billetera. Quien las tiene, tiene tu dinero.
+w Nunca escribas tus palabras secretas en una página. El soporte de verdad no las pide.
+
+@buyer-link
+c Vendes una bicicleta en Magpie. Su dirección es magpie.example.
+f Comprador
+a Cuenta nueva, creada hoy
+> ¡Hola! Me quedo la bici, ya la he pagado con envío
+> {1:Para recibir el dinero, abre esto y escribe tu tarjeta:} {2:magpie.example.safe-deal.example}
+> Es su servicio nuevo
+1 Para que te paguen no hace falta escribir todos los datos de tu tarjeta.
+2 La dirección termina en "safe-deal". Magpie solo está escrito delante.
+w Deja la conversación y el pago dentro de la plataforma.
+
+@hold-deposit
+c Buscas un móvil de segunda mano.
+f Vendedor
+a Cuenta nueva, sin opiniones
+> Sí, sigue disponible. {1:Nuevo, precintado, a mitad de precio}, me lo regalaron
+> {2:Hay dos personas más interesadas. Envíame $100 a la tarjeta y te lo guardo}
+1 Un precio tan bueno es parte de la trampa.
+2 Los otros compradores son inventados para meterte prisa.
+w Nada de señales a desconocidos. Primero verlo, luego pagar.
+
+@flat-abroad
+c Buscas piso.
+f James Whitfield
+a j.whitfield@quickmail.example
+s Re: Piso en el centro, $450 al mes
+> ¡Gracias por su interés! El piso está libre y los gastos están incluidos.
+> {1:Trabajo en el extranjero y no puedo enseñárselo.} {2:Envíe el primer mes y una fianza, y un mensajero le llevará las llaves.}
+> Si no le gusta, se lo devuelvo todo.
+1 Un dueño que no puede abrir la puerta normalmente no es el dueño.
+2 El dinero ahora, las llaves después. No hay llaves.
+w Nunca pagues por una casa que no has pisado.
+
+@virus-window
+f {1:alert-center.example}
+s ¡ATENCIÓN! 5 virus encontrados
+> Su ordenador está bloqueado. Están robando sus fotos y contraseñas.
+> {2:No apague el ordenador. Llame al soporte inmediatamente.}
+b Llamar al soporte
+1 Una página web no puede mirar dentro de tu ordenador. Solo puede asustarte.
+2 Apagarlo es justo lo que acabaría con el teatro.
+w Cierra la página. Si no se cierra, reinicia el ordenador. No llames.
+
+@screen-help
+f Lynx Computers
+a Llamada entrante
+> Hola, soporte técnico de Lynx. Su ordenador nos está enviando señales de error.
+> Han entrado unos hackers. No se preocupe, yo le ayudo.
+> {1:Instale un pequeño programa para que yo pueda ver su pantalla.}
+> Después {2:abra su banco y comprobamos que el dinero sigue ahí}.
+1 Ese programa les entrega tu ordenador.
+2 Ahí está. Ningún técnico necesita ver tu banco.
+w Ninguna empresa te llama por un virus. Cuelga.
+
+@mailbox-full
+f Equipo de Correo
+a {1:no-reply@mail-storage-alert.example}
+s Su buzón será eliminado en 24 horas
+> No queda espacio. {2:Confirme su contraseña} o {3:todos sus mensajes serán eliminados}.
+b Conservar mi buzón
+1 No es la dirección de tu servicio de correo.
+2 Tu correo ya sabe tu contraseña. Nunca la pregunta.
+3 Perderlo todo asusta mucho. Por eso lo dicen.
+w Abre tu correo como siempre. Si algo va mal, lo verás allí.
+
+@code-by-mistake
+f Número desconocido
+a No está en tus contactos
+> ¡Hola, perdona la molestia! Puse un número equivocado
+> {1:Te acaba de llegar un código, ¿me lo envías?} {2:Lo necesito mucho, por favor}
+1 Es tu código. Con él se quedan con tu cuenta.
+2 Cuentan con tu buena voluntad.
+w Un código que llega a tu teléfono es solo tuyo. Siempre.
+
+@sim-expires
+f Badger Mobile
+a Llamada entrante
+> Hola, Badger Mobile. Hoy termina el contrato de su número.
+> {1:Si no lo renovamos ahora, su número pasará a otra persona.}
+> Es gratis. Le mando un mensaje y {2:solo tiene que decirme el código}.
+1 Un contrato de teléfono no caduca de un día para otro.
+2 Ese código abre tus cuentas, no renueva nada.
+w Cuelga. Si quien llama te pide un código, es una estafa.
+
+@free-phone
+f Premios Finch TV
+a rewards@{1:finchtv-gift.example}
+s ¡Felicidades, hoy has ganado!
+> Has sido elegido para recibir un móvil nuevo. {2:Solo paga $2,99 por el envío.}
+b Recoger mi premio
+1 La dirección real es finchtv.example. Esta es una copia con una palabra de más.
+2 Con los $2,99 consiguen tu tarjeta. Luego llegan cobros más grandes.
+w No se puede ganar un sorteo en el que no participaste.
+
+@cafe-winner
+c Ayer participaste en un sorteo de la página "green.cafe".
+f {1:green.cafe_prizes}
+a Solicitud de mensaje
+> ¡Felicidades! Has ganado nuestro sorteo
+> {2:Para recibir el premio, paga el envío en una hora}: green-prizes.example
+1 La página del café se llama "green.cafe". Esta es una copia.
+2 Un regalo que tienes que pagar no es un regalo.
+w Abre la página real del café y pregunta allí.
+
+@urgent-surgery
+f Ayuda a la pequeña Emma
+a {1:Página creada hace 2 días}
+s Emma necesita una operación esta noche
+> {2:Cada minuto cuenta.} Los médicos esperan el pago.
+> {3:Envía lo que puedas a esta tarjeta o billetera de criptomonedas.} ¡Comparte!
+1 Sin pasado, sin informes, sin teléfono.
+2 La pena y la prisa juntas apagan las dudas.
+3 Una organización real tiene la cuenta a su propio nombre.
+w Dona a organizaciones que hayas buscado tú, no al número de tarjeta de una publicación.
+
+@parking-sticker
+c Estás ante un parquímetro. Lleva impresa la dirección de la ciudad: parking.city.example.
+f Pegatina en el parquímetro
+s Paga aquí con el móvil
+> {1:Hay una pegatina con un código QR encima del antiguo.}
+> Abre: {2:easy-parking-pay.example}
+1 Alguien ha tapado el código de la ciudad con el suyo.
+2 No coincide con la dirección impresa en el parquímetro.
+w Paga en la aplicación oficial o en la máquina. Prueba el borde del QR con la uña.
+
+@two-months-love
+c Lleváis dos meses escribiéndoos. Nunca os habéis visto.
+f Michael
+a En tus contactos
+> Mi amor, dentro de dos semanas por fin voy a verte
+> {1:Pero aquí en el barco me han bloqueado la tarjeta} y tengo que pagar los documentos
+> {2:¿Me ayudas con $900? Solo confío en ti}
+1 Siempre hay una razón para no venir ni llamar.
+2 La confianza es la llave que llevan dos meses fabricando.
+w Quien te quiere no te pide dinero antes de conocerte. Cuéntaselo hoy a un amigo.
+
+@money-found
+c El año pasado unos estafadores te quitaron dinero.
+f Centro Internacional de Reembolsos
+a {1:case@fund-recovery-center.example}
+s Hemos encontrado su dinero
+> El grupo que le engañó ha sido detenido. {2:Hay $4.200 listos para devolverle.}
+> {3:Pague $180 de tramitación} y mañana los recibirá.
+1 Ninguna policía escribe desde una dirección así.
+2 Saben lo que perdiste porque los estafadores venden listas de víctimas.
+3 Te piden que pagues para que te paguen.
+w Nadie devuelve dinero robado a cambio de una comisión. Es la segunda parte de la misma estafa.
+
+@hotel-check
+c Reservaste este hotel en Stork Travel. El mensaje llegó al chat de la reserva.
+f Hotel Linden
+a Chat de Stork Travel
+> Estimado huésped, {1:no hemos podido verificar su tarjeta}
+> Confírmela {2:en 12 horas o su reserva será cancelada}: {3:storktravel-confirm.example}
+1 Los ladrones entran en las cuentas de los hoteles y escriben desde el chat real.
+2 Saben que te da miedo quedarte sin habitación.
+3 No es la web real, storktravel.example. Eso los delata.
+w Llama al hotel al número que aparece en su propia web.
+
+@power-cut
+f Electricidad Municipal
+> {1:Hoy a las 17:00 le cortaremos la luz} por una factura pendiente de $64. Pague ahora: {2:citypower-pay.example}
+1 Las compañías eléctricas avisan por carta y con semanas de antelación.
+2 Un nombre que parece bueno con una palabra añadida al final.
+w Coge tu última factura y llama al número que lleva impreso.
+
+@teacher-card
+c Es el chat de padres de la clase de tu hijo.
+f Señora Reyes, tutora
+a {1:Número nuevo, se unió hoy}
+> Queridos padres, este es mi número nuevo
+> Estamos juntando dinero para la excursión. {2:$35 a esta tarjeta antes de las 19:00, por favor}
+1 Cualquiera puede copiar el nombre y la foto de una maestra.
+2 Una tarjeta privada y un plazo. Los colegios no cobran así.
+w Llama al número antiguo de la maestra o pregunta mañana en el colegio.
+
+@bank-notice
+f Otter Bank
+> Pago de $42,10 en Green Grocer, 14:32. {1:¿No has sido tú? Llama al número que está detrás de tu tarjeta.}
+1 Sin enlace y sin código. Te manda a un número que ya tienes.
+w Un aviso real informa. No empuja.
+
+@own-code
+c Estás entrando en tu banco ahora mismo.
+f Otter Bank
+> {1:481 920 es tu código de acceso.} {2:Nunca te lo pediremos.}
+1 Lo has pedido tú hace un momento.
+2 Un mensaje real te dice que te guardes el código.
+w Escríbelo tú y no se lo digas a nadie.
+
+@uninvited-code
+c No estás entrando en ningún sitio.
+f Otter Bank
+> 770 216 es tu código de acceso. {1:No lo compartas nunca, ni siquiera con nosotros.}
+1 El mensaje es auténtico, y esa es la alarma.
+w El código es real, así que alguien sabe tu contraseña. No des el código a nadie y cambia la contraseña.
+
+@parcel-today
+c El lunes pediste unos zapatos.
+f Heron Post
+> Tu paquete llega hoy entre las 14:00 y las 16:00. {1:No tienes que hacer nada.}
+1 Sin enlace, sin pago, sin prisa.
+w Un mensaje que no pide nada no puede quitarte nada.
+
+@lamp-receipt
+c Compraste una lámpara hace diez minutos.
+f Magpie Market
+a orders@{1:magpie.example}
+s Tu pedido está confirmado
+> Hola, Álex:
+> {2:1 lámpara de mesa, $34,00}, pagada con la tarjeta terminada en 42. Te escribiremos cuando salga.
+1 La dirección exacta de la tienda, sin nada añadido.
+2 Saben lo que compraste porque de verdad lo compraste.
+w Si un mensaje encaja con lo que acabas de hacer, normalmente está bien.
+
+@clinic-call
+c Tienes una cita el jueves.
+f Clínica Calle Verde
+a Llamada entrante
+> Hola, le llamo de la Clínica Calle Verde por su cita del jueves a las nueve y media.
+> Si no le viene bien, {1:llámenos al número de su tarjeta de citas}.
+> {2:No necesito ningún dato suyo.} ¡Que tenga un buen día!
+1 Te mandan a un número que ya tienes.
+2 Ni códigos, ni tarjeta, ni preguntas.
+w A quien llama de verdad no le importa que cuelgues y llames tú.
+
+@bank-hangs-up
+f Otter Bank
+a Llamada entrante
+> Buenas tardes, Otter Bank. Hemos visto un pago poco habitual y lo hemos dejado en pausa.
+> {1:No le voy a pedir códigos ni contraseñas.}
+> {2:Por favor, cuelgue y llámenos al número que está detrás de su tarjeta}, y lo resolvemos juntos.
+1 Un estafador necesita tu código. Esta persona no lo quiere.
+2 Solo un banco de verdad te pide que le cuelgues.
+w Suena a estafa, pero hace lo contrario. Fíjate en lo que te piden hacer.
+
+@bread
+f Mamá
+a En tus contactos, su número de siempre
+> ¿Compras pan de camino a casa?
+> {1:Y llámame cuando puedas}, no es urgente
+1 Su número de siempre, nada de dinero y ganas de hablar.
+w No todos los mensajes son una trampa. Compra el pan.
+
+@it-monday
+f Informática, Birch & Co
+a it@{1:birch-co.example}
+s Contraseñas nuevas desde el lunes
+> Hola a todos: el lunes, al entrar, se os pedirá elegir una contraseña nueva.
+> {2:No enviaremos enlaces. Abrid el portal como siempre.}
+1 La dirección de tu empresa, letra por letra.
+2 Un aviso real te lleva a la puerta de siempre.
+w Un buen correo de seguridad no mete prisa ni pide contraseñas.
+
+@march-report
+f Laura Stein
+a laura.stein@{1:birch-co.example}
+s Informe de marzo
+> Hola, ¿me envías el informe de marzo cuando tengas un momento? {2:Sin prisa, mañana está bien.}
+> Gracias, Laura
+1 La dirección real de la empresa.
+2 Una petición normal, y tiempo para preguntar si dudas.
+w La dirección correcta, trabajo normal y ninguna presión. Así es lo real.
+
+@parking-ends
+c Aparcaste en el centro y pagaste en la aplicación.
+f Aparcamiento Municipal
+> Tu aparcamiento en la zona 14 termina en 10 minutos. {1:Puedes ampliarlo en la aplicación.}
+1 Encaja con lo que hiciste y no hay ningún enlace.
+w Abre tú la aplicación y verás lo mismo.
+
+@price-change
+f Finch TV
+a hello@{1:finchtv.example}
+s Tu precio cambia el 1 de marzo
+> Desde el 1 de marzo tu plan costará $9,99 en vez de $8,99.
+> {2:No tienes que hacer nada.} Puedes cancelar en tu cuenta cuando quieras.
+1 La dirección exacta del servicio.
+2 Ni botón, ni tarjeta, ni plazo.
+w Molesto pero honesto. Una mala noticia no siempre es una estafa.
+
+@new-laptop
+c Hace un minuto entraste en Magpie con tu portátil nuevo.
+f Magpie Market
+a security@{1:magpie.example}
+s Nuevo acceso a tu cuenta
+> Un portátil nuevo entró a las 18:04. {2:Si has sido tú, ignora este mensaje.}
+> Si no, abre Magpie y cambia tu contraseña.
+1 La dirección exacta de la página.
+2 Has sido tú, y no te pide nada.
+w Los avisos de acceso son útiles. Los falsos siempre traen un botón que pulsar.
+
+@bike-buyer
+c Vendes una bicicleta por internet.
+f Tomás
+a Cuenta desde 2019, 14 opiniones
+> Hola, ¿sigue en venta la bici?
+> {1:¿Podría ir a verla el sábado? Si está todo bien, pago en efectivo}
+1 Quiere verla, paga en el momento y no manda enlaces.
+w Un comprador normal es un poco aburrido. Es buena señal.
+
+@courier-door
+c Hoy esperas una entrega.
+f Repartidor
+a Llamada entrante
+> Hola, soy de Heron Post. Estoy en su puerta con un paquete, pero no abre nadie.
+> {1:¿Se lo dejo a un vecino o vuelvo mañana?}
+1 Ni dinero ni códigos, solo una pregunta sencilla.
+w Los repartidores sí llaman. Los de verdad solo quieren entregar la caja.
+
+@tax-letter
+c La dirección real de Hacienda es tax.gov.example.
+f Oficina de Impuestos
+a notice@{1:tax.gov.example}
+s Hay una carta nueva en su cuenta
+> Tiene una carta nueva de la Oficina de Impuestos. {2:Por su seguridad, este correo no contiene enlaces.}
+> Para leerla, entre como lo hace siempre.
+1 La dirección oficial exacta, sin nada detrás.
+2 No te lleva a ningún sitio. Vas tú.
+w Un correo oficial puede ser real. Los seguros te dejan entrar por tu cuenta.
+
+@museum-guide
+c Estás en un museo, frente a un cuadro. La web del museo es museum.example.
+f Cartel junto al cuadro
+s Audioguía
+> El código QR está impreso en el propio cartel.
+> Abre: {1:museum.example/guide}. {2:Gratis, sin registro.}
+1 La dirección del propio museo. Lo que va tras la barra es solo una página suya.
+2 No quiere ni tu tarjeta ni tu nombre.
+w Impreso en el cartel, una dirección honesta y nada que pagar. Disfruta de la guía.
+
+@concert-seats
+c Ayer compraste dos entradas para un concierto.
+f Sala Lark Hall
+a tickets@{1:larkhall.example}
+s Tus asientos para el sábado
+> {2:Fila 8, asientos 11 y 12.} Las puertas abren a las 19:00. Enseña en la entrada las entradas de tu cuenta.
+1 La dirección propia de la sala.
+2 Los asientos correctos para el día correcto. Solo la sala real lo sabe.
+w Conoce los detalles y no pide nada. Hasta el sábado.
+
+@data-left
+f Badger Mobile
+> Has usado el 80 % de los datos de este mes. {1:Los detalles están en la aplicación.}
+1 Solo información. Ni enlace ni pago.
+w Si dudas, abre tú la aplicación. Dirá lo mismo.
+
+@school-call
+c Tu hijo Leo está en el colegio.
+f Secretaría del colegio
+a Llamada entrante
+> Hola, le llamo de la secretaría del colegio. Leo tiene unas décimas de fiebre y quiere irse a casa.
+> ¿Podría venir a buscarlo? {1:Está aquí sentado conmigo, ¿quiere hablar con él?}
+> {2:También puede llamarnos usted al número del colegio.}
+1 Te ofrecen la prueba antes de que la pidas.
+2 No les importa que lo compruebes.
+w Una noticia preocupante, pero sin dinero ni secretos. Esa es la diferencia.
+
+@museum-trip
+c Es el chat de padres de la clase de tu hijo.
+f Señora Reyes, tutora
+a Su número de siempre
+> Queridos padres, el viernes vamos al museo. {1:Dadles un bocadillo y agua, por favor}
+1 Ni dinero ni enlaces. Solo un bocadillo.
+w Los mensajes reales suelen ser cosas pequeñas de cada día.
+
+@forgot-password
+c Hace un minuto pulsaste "Olvidé mi contraseña" en Finch TV.
+f Finch TV
+a hello@{1:finchtv.example}
+s Elige una contraseña nueva
+> {2:Nos has pedido restablecer tu contraseña.} El botón funciona durante 30 minutos.
+> Si no has sido tú, ignora este correo.
+b Elegir contraseña nueva
+1 La dirección exacta del servicio.
+2 Es verdad, lo pediste hace un minuto.
+w Si no lo hubieras pedido, el mismo correo sería una alarma.
+
+@library-book
+f Biblioteca Municipal
+> Tu libro vence el 14 de marzo. {1:Puedes renovarlo en el mostrador o en tu cuenta.}
+1 Ni multa, ni enlace, ni prisa.
+w Es la biblioteca. Solo quieren que vuelva el libro.
+
+@water-off
+f Vecino del piso 12
+a En tus contactos
+> ¡Hola! Mañana no habrá agua de 10 a 12, {1:el aviso está junto al ascensor}
+1 Puedes ir a ver el aviso con tus propios ojos.
+w Es fácil confiar en lo que puedes comprobar tú mismo.

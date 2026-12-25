@@ -1,0 +1,25 @@
+{
+  "name": "nice-try",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The daily scam game. Five messages a day: some are real, some want your money.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node tools/build.ts",
+    "serve": "node tools/serve.ts",
+    "check": "tsc --noEmit",
+    "test": "node --test 'test/*.test.ts'",
+    "e2e": "node e2e/run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "axe-core": "^4.14.1",
+    "esbuild": "^0.28.2",
+    "jsqr": "^1.4.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}
